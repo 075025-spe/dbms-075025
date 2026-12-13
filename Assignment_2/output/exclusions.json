@@ -1,0 +1,47 @@
+[
+  {
+    "row": 20,
+    "reason": [
+      "amount outside range"
+    ],
+    "record": {
+      "transaction_id": "T0000020",
+      "account_id": "A000769",
+      "transaction_date": "2025-01-31",
+      "transaction_type": "deposit",
+      "amount_inr": -500,
+      "channel": "internet_banking",
+      "status": "success"
+    }
+  },
+  {
+    "row": 30,
+    "reason": [
+      "invalid date"
+    ],
+    "record": {
+      "transaction_id": "T0000030",
+      "account_id": "A001008",
+      "transaction_date": "31/13/2025",
+      "transaction_type": "withdrawal",
+      "amount_inr": 47614.6,
+      "channel": "ATM",
+      "status": "success"
+    }
+  },
+  {
+    "row": 10001,
+    "reason": [
+      "exact duplicate"
+    ],
+    "record": {
+      "transaction_id": "T0000001",
+      "account_id": "A000002",
+      "transaction_date": "2025-05-09",
+      "transaction_type": "transfer",
+      "amount_inr": 45141.43,
+      "channel": "branch",
+      "status": "success"
+    }
+  }
+]

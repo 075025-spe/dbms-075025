@@ -1,0 +1,218 @@
+{
+  "status": [
+    {
+      "$group": {
+        "_id": "$status",
+        "attempts": {
+          "$sum": 1
+        }
+      }
+    },
+    {
+      "$sort": {
+        "_id": 1
+      }
+    }
+  ],
+  "channels": [
+    {
+      "$group": {
+        "_id": "$channel",
+        "attempts": {
+          "$sum": 1
+        },
+        "failed": {
+          "$sum": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$status",
+                  "failed"
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        },
+        "pending": {
+          "$sum": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$status",
+                  "pending"
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$set": {
+        "failurePct": {
+          "$multiply": [
+            100,
+            {
+              "$divide": [
+                "$failed",
+                "$attempts"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "$sort": {
+        "failurePct": -1,
+        "_id": 1
+      }
+    }
+  ],
+  "months": [
+    {
+      "$match": {
+        "channel": "ATM",
+        "transaction_type": "withdrawal",
+        "status": "success"
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "$substrBytes": [
+            "$transaction_date",
+            0,
+            7
+          ]
+        },
+        "withdrawals": {
+          "$sum": 1
+        },
+        "paise": {
+          "$sum": {
+            "$toLong": {
+              "$round": [
+                {
+                  "$multiply": [
+                    "$amount_inr",
+                    100
+                  ]
+                },
+                0
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "$set": {
+        "start": {
+          "$dateFromString": {
+            "dateString": {
+              "$concat": [
+                "$_id",
+                "-01"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "$set": {
+        "days": {
+          "$dateDiff": {
+            "startDate": "$start",
+            "endDate": {
+              "$dateAdd": {
+                "startDate": "$start",
+                "unit": "month",
+                "amount": 1
+              }
+            },
+            "unit": "day"
+          }
+        }
+      }
+    },
+    {
+      "$project": {
+        "withdrawals": 1,
+        "days": 1,
+        "paise": 1,
+        "dailyINR": {
+          "$divide": [
+            "$paise",
+            {
+              "$multiply": [
+                100,
+                "$days"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "$sort": {
+        "dailyINR": -1,
+        "_id": 1
+      }
+    }
+  ],
+  "control": [
+    {
+      "$match": {
+        "channel": "ATM",
+        "transaction_type": "withdrawal",
+        "status": "success"
+      }
+    },
+    {
+      "$group": {
+        "_id": null,
+        "paise": {
+          "$sum": {
+            "$toLong": {
+              "$round": [
+                {
+                  "$multiply": [
+                    "$amount_inr",
+                    100
+                  ]
+                },
+                0
+              ]
+            }
+          }
+        },
+        "withdrawals": {
+          "$sum": 1
+        }
+      }
+    }
+  ],
+  "duplicates": [
+    {
+      "$group": {
+        "_id": "$transaction_id",
+        "n": {
+          "$sum": 1
+        }
+      }
+    },
+    {
+      "$match": {
+        "n": {
+          "$gt": 1
+        }
+      }
+    }
+  ]
+}
