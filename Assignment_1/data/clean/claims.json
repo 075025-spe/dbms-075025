@@ -1,0 +1,4634 @@
+[
+  {
+    "_id": "C0001",
+    "itemId": "I0001",
+    "claimedOn": "2026-08-09",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0002",
+    "itemId": "I0002",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0003",
+    "itemId": "I0005",
+    "claimedOn": "2026-07-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0004",
+    "itemId": "I0006",
+    "claimedOn": "2026-08-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0005",
+    "itemId": "I0007",
+    "claimedOn": "2026-08-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0006",
+    "itemId": "I0008",
+    "claimedOn": "2026-09-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0007",
+    "itemId": "I0009",
+    "claimedOn": "2026-07-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0008",
+    "itemId": "I0011",
+    "claimedOn": "2026-07-30",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0009",
+    "itemId": "I0011",
+    "claimedOn": "2026-08-08",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0010",
+    "itemId": "I0013",
+    "claimedOn": "2026-07-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0011",
+    "itemId": "I0014",
+    "claimedOn": "2026-07-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0012",
+    "itemId": "I0015",
+    "claimedOn": "2026-08-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0013",
+    "itemId": "I0016",
+    "claimedOn": "2026-08-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0014",
+    "itemId": "I0017",
+    "claimedOn": "2026-10-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0015",
+    "itemId": "I0018",
+    "claimedOn": "2026-07-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0016",
+    "itemId": "I0019",
+    "claimedOn": "2026-10-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0017",
+    "itemId": "I0019",
+    "claimedOn": "2026-10-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0018",
+    "itemId": "I0020",
+    "claimedOn": "2026-09-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0019",
+    "itemId": "I0022",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0020",
+    "itemId": "I0023",
+    "claimedOn": "2026-09-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0021",
+    "itemId": "I0024",
+    "claimedOn": "2026-09-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0022",
+    "itemId": "I0025",
+    "claimedOn": "2026-07-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0023",
+    "itemId": "I0026",
+    "claimedOn": "2026-07-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0024",
+    "itemId": "I0030",
+    "claimedOn": "2026-07-19",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0025",
+    "itemId": "I0032",
+    "claimedOn": "2026-09-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0026",
+    "itemId": "I0034",
+    "claimedOn": "2026-09-19",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0027",
+    "itemId": "I0036",
+    "claimedOn": "2026-08-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0028",
+    "itemId": "I0037",
+    "claimedOn": "2026-08-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0029",
+    "itemId": "I0038",
+    "claimedOn": "2026-09-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0030",
+    "itemId": "I0039",
+    "claimedOn": "2026-07-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0031",
+    "itemId": "I0042",
+    "claimedOn": "2026-09-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0032",
+    "itemId": "I0044",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0033",
+    "itemId": "I0045",
+    "claimedOn": "2026-07-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0034",
+    "itemId": "I0046",
+    "claimedOn": "2026-09-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0035",
+    "itemId": "I0047",
+    "claimedOn": "2026-10-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0036",
+    "itemId": "I0048",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0037",
+    "itemId": "I0049",
+    "claimedOn": "2026-08-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0038",
+    "itemId": "I0051",
+    "claimedOn": "2026-09-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0039",
+    "itemId": "I0052",
+    "claimedOn": "2026-08-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0040",
+    "itemId": "I0053",
+    "claimedOn": "2026-09-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0041",
+    "itemId": "I0055",
+    "claimedOn": "2026-07-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0042",
+    "itemId": "I0057",
+    "claimedOn": "2026-08-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0043",
+    "itemId": "I0058",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0044",
+    "itemId": "I0059",
+    "claimedOn": "2026-08-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0045",
+    "itemId": "I0061",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0046",
+    "itemId": "I0063",
+    "claimedOn": "2026-10-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0047",
+    "itemId": "I0064",
+    "claimedOn": "2026-10-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0048",
+    "itemId": "I0065",
+    "claimedOn": "2026-08-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0049",
+    "itemId": "I0067",
+    "claimedOn": "2026-07-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0050",
+    "itemId": "I0068",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0051",
+    "itemId": "I0069",
+    "claimedOn": "2026-09-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0052",
+    "itemId": "I0070",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0053",
+    "itemId": "I0071",
+    "claimedOn": "2026-09-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0054",
+    "itemId": "I0073",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0055",
+    "itemId": "I0075",
+    "claimedOn": "2026-09-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0056",
+    "itemId": "I0076",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0057",
+    "itemId": "I0078",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0058",
+    "itemId": "I0079",
+    "claimedOn": "2026-08-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0059",
+    "itemId": "I0081",
+    "claimedOn": "2026-08-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0060",
+    "itemId": "I0082",
+    "claimedOn": "2026-09-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0061",
+    "itemId": "I0084",
+    "claimedOn": "2026-09-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0062",
+    "itemId": "I0085",
+    "claimedOn": "2026-08-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0063",
+    "itemId": "I0086",
+    "claimedOn": "2026-09-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0064",
+    "itemId": "I0088",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0065",
+    "itemId": "I0089",
+    "claimedOn": "2026-07-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0066",
+    "itemId": "I0089",
+    "claimedOn": "2026-07-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0067",
+    "itemId": "I0090",
+    "claimedOn": "2026-07-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0068",
+    "itemId": "I0091",
+    "claimedOn": "2026-08-12",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0069",
+    "itemId": "I0093",
+    "claimedOn": "2026-08-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0070",
+    "itemId": "I0094",
+    "claimedOn": "2026-09-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0071",
+    "itemId": "I0095",
+    "claimedOn": "2026-07-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0072",
+    "itemId": "I0096",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0073",
+    "itemId": "I0098",
+    "claimedOn": "2026-09-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0074",
+    "itemId": "I0099",
+    "claimedOn": "2026-09-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0075",
+    "itemId": "I0101",
+    "claimedOn": "2026-10-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0076",
+    "itemId": "I0102",
+    "claimedOn": "2026-09-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0077",
+    "itemId": "I0103",
+    "claimedOn": "2026-09-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0078",
+    "itemId": "I0104",
+    "claimedOn": "2026-09-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0079",
+    "itemId": "I0104",
+    "claimedOn": "2026-09-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0080",
+    "itemId": "I0105",
+    "claimedOn": "2026-10-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0081",
+    "itemId": "I0106",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0082",
+    "itemId": "I0107",
+    "claimedOn": "2026-07-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0083",
+    "itemId": "I0108",
+    "claimedOn": "2026-09-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0084",
+    "itemId": "I0110",
+    "claimedOn": "2026-09-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0085",
+    "itemId": "I0113",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0086",
+    "itemId": "I0114",
+    "claimedOn": "2026-09-24",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0087",
+    "itemId": "I0116",
+    "claimedOn": "2026-07-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0088",
+    "itemId": "I0118",
+    "claimedOn": "2026-08-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0089",
+    "itemId": "I0118",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0090",
+    "itemId": "I0121",
+    "claimedOn": "2026-08-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0091",
+    "itemId": "I0124",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0092",
+    "itemId": "I0125",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0093",
+    "itemId": "I0126",
+    "claimedOn": "2026-08-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0094",
+    "itemId": "I0127",
+    "claimedOn": "2026-09-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0095",
+    "itemId": "I0129",
+    "claimedOn": "2026-09-12",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0096",
+    "itemId": "I0130",
+    "claimedOn": "2026-08-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0097",
+    "itemId": "I0131",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0098",
+    "itemId": "I0133",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0099",
+    "itemId": "I0134",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0100",
+    "itemId": "I0135",
+    "claimedOn": "2026-08-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0101",
+    "itemId": "I0137",
+    "claimedOn": "2026-08-10",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0102",
+    "itemId": "I0139",
+    "claimedOn": "2026-07-16",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0103",
+    "itemId": "I0141",
+    "claimedOn": "2026-09-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0104",
+    "itemId": "I0143",
+    "claimedOn": "2026-07-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0105",
+    "itemId": "I0144",
+    "claimedOn": "2026-09-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0106",
+    "itemId": "I0146",
+    "claimedOn": "2026-09-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0107",
+    "itemId": "I0147",
+    "claimedOn": "2026-09-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0108",
+    "itemId": "I0148",
+    "claimedOn": "2026-08-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0109",
+    "itemId": "I0149",
+    "claimedOn": "2026-08-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0110",
+    "itemId": "I0151",
+    "claimedOn": "2026-09-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0111",
+    "itemId": "I0153",
+    "claimedOn": "2026-09-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0112",
+    "itemId": "I0155",
+    "claimedOn": "2026-10-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0113",
+    "itemId": "I0156",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0114",
+    "itemId": "I0158",
+    "claimedOn": "2026-09-24",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0115",
+    "itemId": "I0159",
+    "claimedOn": "2026-07-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0116",
+    "itemId": "I0160",
+    "claimedOn": "2026-09-16",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0117",
+    "itemId": "I0161",
+    "claimedOn": "2026-08-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0118",
+    "itemId": "I0163",
+    "claimedOn": "2026-09-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0119",
+    "itemId": "I0165",
+    "claimedOn": "2026-07-31",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0120",
+    "itemId": "I0167",
+    "claimedOn": "2026-09-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0121",
+    "itemId": "I0168",
+    "claimedOn": "2026-10-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0122",
+    "itemId": "I0169",
+    "claimedOn": "2026-09-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0123",
+    "itemId": "I0170",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0124",
+    "itemId": "I0171",
+    "claimedOn": "2026-09-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0125",
+    "itemId": "I0174",
+    "claimedOn": "2026-08-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0126",
+    "itemId": "I0176",
+    "claimedOn": "2026-08-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0127",
+    "itemId": "I0179",
+    "claimedOn": "2026-08-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0128",
+    "itemId": "I0180",
+    "claimedOn": "2026-07-29",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0129",
+    "itemId": "I0181",
+    "claimedOn": "2026-07-25",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0130",
+    "itemId": "I0182",
+    "claimedOn": "2026-07-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0131",
+    "itemId": "I0183",
+    "claimedOn": "2026-09-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0132",
+    "itemId": "I0185",
+    "claimedOn": "2026-07-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0133",
+    "itemId": "I0188",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0134",
+    "itemId": "I0189",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0135",
+    "itemId": "I0190",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0136",
+    "itemId": "I0192",
+    "claimedOn": "2026-09-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0137",
+    "itemId": "I0194",
+    "claimedOn": "2026-07-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0138",
+    "itemId": "I0195",
+    "claimedOn": "2026-10-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0139",
+    "itemId": "I0197",
+    "claimedOn": "2026-07-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0140",
+    "itemId": "I0199",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0141",
+    "itemId": "I0200",
+    "claimedOn": "2026-09-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0142",
+    "itemId": "I0201",
+    "claimedOn": "2026-09-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0143",
+    "itemId": "I0202",
+    "claimedOn": "2026-08-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0144",
+    "itemId": "I0203",
+    "claimedOn": "2026-10-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0145",
+    "itemId": "I0203",
+    "claimedOn": "2026-10-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0146",
+    "itemId": "I0205",
+    "claimedOn": "2026-07-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0147",
+    "itemId": "I0206",
+    "claimedOn": "2026-07-02",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0148",
+    "itemId": "I0207",
+    "claimedOn": "2026-09-30",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0149",
+    "itemId": "I0208",
+    "claimedOn": "2026-10-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0150",
+    "itemId": "I0209",
+    "claimedOn": "2026-07-29",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0151",
+    "itemId": "I0209",
+    "claimedOn": "2026-08-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0152",
+    "itemId": "I0210",
+    "claimedOn": "2026-09-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0153",
+    "itemId": "I0212",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0154",
+    "itemId": "I0213",
+    "claimedOn": "2026-08-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0155",
+    "itemId": "I0214",
+    "claimedOn": "2026-09-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0156",
+    "itemId": "I0214",
+    "claimedOn": "2026-09-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0157",
+    "itemId": "I0216",
+    "claimedOn": "2026-08-12",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0158",
+    "itemId": "I0217",
+    "claimedOn": "2026-07-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0159",
+    "itemId": "I0218",
+    "claimedOn": "2026-09-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0160",
+    "itemId": "I0219",
+    "claimedOn": "2026-07-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0161",
+    "itemId": "I0221",
+    "claimedOn": "2026-09-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0162",
+    "itemId": "I0222",
+    "claimedOn": "2026-09-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0163",
+    "itemId": "I0222",
+    "claimedOn": "2026-09-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0164",
+    "itemId": "I0223",
+    "claimedOn": "2026-08-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0165",
+    "itemId": "I0225",
+    "claimedOn": "2026-07-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0166",
+    "itemId": "I0227",
+    "claimedOn": "2026-09-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0167",
+    "itemId": "I0228",
+    "claimedOn": "2026-09-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0168",
+    "itemId": "I0229",
+    "claimedOn": "2026-08-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0169",
+    "itemId": "I0230",
+    "claimedOn": "2026-09-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0170",
+    "itemId": "I0230",
+    "claimedOn": "2026-09-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0171",
+    "itemId": "I0231",
+    "claimedOn": "2026-08-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0172",
+    "itemId": "I0233",
+    "claimedOn": "2026-08-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0173",
+    "itemId": "I0234",
+    "claimedOn": "2026-08-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0174",
+    "itemId": "I0235",
+    "claimedOn": "2026-09-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0175",
+    "itemId": "I0236",
+    "claimedOn": "2026-09-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0176",
+    "itemId": "I0236",
+    "claimedOn": "2026-09-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0177",
+    "itemId": "I0237",
+    "claimedOn": "2026-07-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0178",
+    "itemId": "I0238",
+    "claimedOn": "2026-08-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0179",
+    "itemId": "I0239",
+    "claimedOn": "2026-07-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0180",
+    "itemId": "I0241",
+    "claimedOn": "2026-07-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0181",
+    "itemId": "I0242",
+    "claimedOn": "2026-07-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0182",
+    "itemId": "I0243",
+    "claimedOn": "2026-09-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0183",
+    "itemId": "I0244",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0184",
+    "itemId": "I0245",
+    "claimedOn": "2026-09-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0185",
+    "itemId": "I0246",
+    "claimedOn": "2026-08-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0186",
+    "itemId": "I0247",
+    "claimedOn": "2026-09-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0187",
+    "itemId": "I0248",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0188",
+    "itemId": "I0249",
+    "claimedOn": "2026-07-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0189",
+    "itemId": "I0251",
+    "claimedOn": "2026-10-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0190",
+    "itemId": "I0252",
+    "claimedOn": "2026-07-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0191",
+    "itemId": "I0253",
+    "claimedOn": "2026-09-22",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0192",
+    "itemId": "I0253",
+    "claimedOn": "2026-10-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0193",
+    "itemId": "I0254",
+    "claimedOn": "2026-07-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0194",
+    "itemId": "I0255",
+    "claimedOn": "2026-07-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0195",
+    "itemId": "I0256",
+    "claimedOn": "2026-08-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0196",
+    "itemId": "I0260",
+    "claimedOn": "2026-08-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0197",
+    "itemId": "I0261",
+    "claimedOn": "2026-08-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0198",
+    "itemId": "I0262",
+    "claimedOn": "2026-09-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0199",
+    "itemId": "I0264",
+    "claimedOn": "2026-07-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0200",
+    "itemId": "I0265",
+    "claimedOn": "2026-10-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0201",
+    "itemId": "I0266",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0202",
+    "itemId": "I0267",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0203",
+    "itemId": "I0269",
+    "claimedOn": "2026-10-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0204",
+    "itemId": "I0270",
+    "claimedOn": "2026-10-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0205",
+    "itemId": "I0272",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0206",
+    "itemId": "I0275",
+    "claimedOn": "2026-07-19",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0207",
+    "itemId": "I0275",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0208",
+    "itemId": "I0276",
+    "claimedOn": "2026-09-08",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0209",
+    "itemId": "I0278",
+    "claimedOn": "2026-08-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0210",
+    "itemId": "I0279",
+    "claimedOn": "2026-09-17",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0211",
+    "itemId": "I0280",
+    "claimedOn": "2026-08-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0212",
+    "itemId": "I0283",
+    "claimedOn": "2026-08-30",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0213",
+    "itemId": "I0284",
+    "claimedOn": "2026-07-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0214",
+    "itemId": "I0286",
+    "claimedOn": "2026-08-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0215",
+    "itemId": "I0288",
+    "claimedOn": "2026-07-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0216",
+    "itemId": "I0291",
+    "claimedOn": "2026-08-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0217",
+    "itemId": "I0292",
+    "claimedOn": "2026-08-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0218",
+    "itemId": "I0293",
+    "claimedOn": "2026-08-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0219",
+    "itemId": "I0295",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0220",
+    "itemId": "I0296",
+    "claimedOn": "2026-08-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0221",
+    "itemId": "I0297",
+    "claimedOn": "2026-09-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0222",
+    "itemId": "I0298",
+    "claimedOn": "2026-09-10",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0223",
+    "itemId": "I0300",
+    "claimedOn": "2026-09-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0224",
+    "itemId": "I0301",
+    "claimedOn": "2026-08-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0225",
+    "itemId": "I0302",
+    "claimedOn": "2026-08-03",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0226",
+    "itemId": "I0303",
+    "claimedOn": "2026-09-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0227",
+    "itemId": "I0305",
+    "claimedOn": "2026-07-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0228",
+    "itemId": "I0306",
+    "claimedOn": "2026-09-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0229",
+    "itemId": "I0307",
+    "claimedOn": "2026-09-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0230",
+    "itemId": "I0308",
+    "claimedOn": "2026-07-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0231",
+    "itemId": "I0309",
+    "claimedOn": "2026-08-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0232",
+    "itemId": "I0310",
+    "claimedOn": "2026-08-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0233",
+    "itemId": "I0311",
+    "claimedOn": "2026-07-09",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0234",
+    "itemId": "I0312",
+    "claimedOn": "2026-08-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0235",
+    "itemId": "I0313",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0236",
+    "itemId": "I0314",
+    "claimedOn": "2026-09-24",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0237",
+    "itemId": "I0316",
+    "claimedOn": "2026-09-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0238",
+    "itemId": "I0317",
+    "claimedOn": "2026-09-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0239",
+    "itemId": "I0318",
+    "claimedOn": "2026-08-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0240",
+    "itemId": "I0320",
+    "claimedOn": "2026-07-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0241",
+    "itemId": "I0321",
+    "claimedOn": "2026-07-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0242",
+    "itemId": "I0322",
+    "claimedOn": "2026-10-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0243",
+    "itemId": "I0322",
+    "claimedOn": "2026-10-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0244",
+    "itemId": "I0325",
+    "claimedOn": "2026-09-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0245",
+    "itemId": "I0326",
+    "claimedOn": "2026-07-30",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0246",
+    "itemId": "I0327",
+    "claimedOn": "2026-08-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0247",
+    "itemId": "I0328",
+    "claimedOn": "2026-10-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0248",
+    "itemId": "I0331",
+    "claimedOn": "2026-07-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0249",
+    "itemId": "I0332",
+    "claimedOn": "2026-09-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0250",
+    "itemId": "I0334",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0251",
+    "itemId": "I0337",
+    "claimedOn": "2026-10-02",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0252",
+    "itemId": "I0338",
+    "claimedOn": "2026-09-25",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0253",
+    "itemId": "I0339",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0254",
+    "itemId": "I0340",
+    "claimedOn": "2026-07-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0255",
+    "itemId": "I0342",
+    "claimedOn": "2026-08-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0256",
+    "itemId": "I0345",
+    "claimedOn": "2026-07-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0257",
+    "itemId": "I0345",
+    "claimedOn": "2026-07-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0258",
+    "itemId": "I0346",
+    "claimedOn": "2026-08-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0259",
+    "itemId": "I0347",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0260",
+    "itemId": "I0348",
+    "claimedOn": "2026-07-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0261",
+    "itemId": "I0349",
+    "claimedOn": "2026-07-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0262",
+    "itemId": "I0356",
+    "claimedOn": "2026-10-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0263",
+    "itemId": "I0357",
+    "claimedOn": "2026-08-08",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0264",
+    "itemId": "I0358",
+    "claimedOn": "2026-09-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0265",
+    "itemId": "I0358",
+    "claimedOn": "2026-09-10",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0266",
+    "itemId": "I0359",
+    "claimedOn": "2026-07-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0267",
+    "itemId": "I0360",
+    "claimedOn": "2026-09-26",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0268",
+    "itemId": "I0361",
+    "claimedOn": "2026-08-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0269",
+    "itemId": "I0361",
+    "claimedOn": "2026-08-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0270",
+    "itemId": "I0362",
+    "claimedOn": "2026-09-20",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0271",
+    "itemId": "I0363",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0272",
+    "itemId": "I0364",
+    "claimedOn": "2026-08-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0273",
+    "itemId": "I0365",
+    "claimedOn": "2026-10-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0274",
+    "itemId": "I0367",
+    "claimedOn": "2026-10-02",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0275",
+    "itemId": "I0369",
+    "claimedOn": "2026-09-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0276",
+    "itemId": "I0370",
+    "claimedOn": "2026-09-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0277",
+    "itemId": "I0371",
+    "claimedOn": "2026-08-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0278",
+    "itemId": "I0372",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0279",
+    "itemId": "I0373",
+    "claimedOn": "2026-07-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0280",
+    "itemId": "I0374",
+    "claimedOn": "2026-08-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0281",
+    "itemId": "I0376",
+    "claimedOn": "2026-09-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0282",
+    "itemId": "I0377",
+    "claimedOn": "2026-09-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0283",
+    "itemId": "I0378",
+    "claimedOn": "2026-07-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0284",
+    "itemId": "I0379",
+    "claimedOn": "2026-08-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0285",
+    "itemId": "I0380",
+    "claimedOn": "2026-09-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0286",
+    "itemId": "I0381",
+    "claimedOn": "2026-07-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0287",
+    "itemId": "I0382",
+    "claimedOn": "2026-09-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0288",
+    "itemId": "I0383",
+    "claimedOn": "2026-10-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0289",
+    "itemId": "I0383",
+    "claimedOn": "2026-10-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0290",
+    "itemId": "I0384",
+    "claimedOn": "2026-09-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0291",
+    "itemId": "I0386",
+    "claimedOn": "2026-08-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0292",
+    "itemId": "I0389",
+    "claimedOn": "2026-08-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0293",
+    "itemId": "I0390",
+    "claimedOn": "2026-07-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0294",
+    "itemId": "I0394",
+    "claimedOn": "2026-08-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0295",
+    "itemId": "I0395",
+    "claimedOn": "2026-07-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0296",
+    "itemId": "I0397",
+    "claimedOn": "2026-09-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0297",
+    "itemId": "I0398",
+    "claimedOn": "2026-09-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0298",
+    "itemId": "I0399",
+    "claimedOn": "2026-09-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0299",
+    "itemId": "I0405",
+    "claimedOn": "2026-09-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0300",
+    "itemId": "I0406",
+    "claimedOn": "2026-09-30",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0301",
+    "itemId": "I0407",
+    "claimedOn": "2026-09-08",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0302",
+    "itemId": "I0409",
+    "claimedOn": "2026-09-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0303",
+    "itemId": "I0412",
+    "claimedOn": "2026-09-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0304",
+    "itemId": "I0413",
+    "claimedOn": "2026-08-22",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0305",
+    "itemId": "I0414",
+    "claimedOn": "2026-10-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0306",
+    "itemId": "I0415",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0307",
+    "itemId": "I0416",
+    "claimedOn": "2026-10-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0308",
+    "itemId": "I0418",
+    "claimedOn": "2026-10-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0309",
+    "itemId": "I0419",
+    "claimedOn": "2026-09-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0310",
+    "itemId": "I0420",
+    "claimedOn": "2026-08-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0311",
+    "itemId": "I0421",
+    "claimedOn": "2026-08-06",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0312",
+    "itemId": "I0422",
+    "claimedOn": "2026-08-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0313",
+    "itemId": "I0423",
+    "claimedOn": "2026-07-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0314",
+    "itemId": "I0424",
+    "claimedOn": "2026-08-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0315",
+    "itemId": "I0424",
+    "claimedOn": "2026-08-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0316",
+    "itemId": "I0426",
+    "claimedOn": "2026-07-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0317",
+    "itemId": "I0427",
+    "claimedOn": "2026-07-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0318",
+    "itemId": "I0427",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0319",
+    "itemId": "I0428",
+    "claimedOn": "2026-08-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0320",
+    "itemId": "I0429",
+    "claimedOn": "2026-09-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0321",
+    "itemId": "I0431",
+    "claimedOn": "2026-08-10",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0322",
+    "itemId": "I0432",
+    "claimedOn": "2026-09-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0323",
+    "itemId": "I0434",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0324",
+    "itemId": "I0436",
+    "claimedOn": "2026-08-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0325",
+    "itemId": "I0437",
+    "claimedOn": "2026-08-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0326",
+    "itemId": "I0438",
+    "claimedOn": "2026-07-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0327",
+    "itemId": "I0439",
+    "claimedOn": "2026-07-29",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0328",
+    "itemId": "I0439",
+    "claimedOn": "2026-08-02",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0329",
+    "itemId": "I0440",
+    "claimedOn": "2026-09-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0330",
+    "itemId": "I0441",
+    "claimedOn": "2026-09-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0331",
+    "itemId": "I0444",
+    "claimedOn": "2026-08-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0332",
+    "itemId": "I0447",
+    "claimedOn": "2026-09-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0333",
+    "itemId": "I0448",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0334",
+    "itemId": "I0451",
+    "claimedOn": "2026-08-22",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0335",
+    "itemId": "I0452",
+    "claimedOn": "2026-08-17",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0336",
+    "itemId": "I0453",
+    "claimedOn": "2026-09-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0337",
+    "itemId": "I0454",
+    "claimedOn": "2026-10-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0338",
+    "itemId": "I0456",
+    "claimedOn": "2026-07-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0339",
+    "itemId": "I0457",
+    "claimedOn": "2026-08-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0340",
+    "itemId": "I0458",
+    "claimedOn": "2026-08-17",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0341",
+    "itemId": "I0460",
+    "claimedOn": "2026-08-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0342",
+    "itemId": "I0461",
+    "claimedOn": "2026-09-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0343",
+    "itemId": "I0461",
+    "claimedOn": "2026-09-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0344",
+    "itemId": "I0462",
+    "claimedOn": "2026-08-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0345",
+    "itemId": "I0463",
+    "claimedOn": "2026-10-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0346",
+    "itemId": "I0464",
+    "claimedOn": "2026-09-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0347",
+    "itemId": "I0465",
+    "claimedOn": "2026-08-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0348",
+    "itemId": "I0466",
+    "claimedOn": "2026-07-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0349",
+    "itemId": "I0468",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0350",
+    "itemId": "I0469",
+    "claimedOn": "2026-09-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0351",
+    "itemId": "I0472",
+    "claimedOn": "2026-09-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0352",
+    "itemId": "I0473",
+    "claimedOn": "2026-08-06",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0353",
+    "itemId": "I0473",
+    "claimedOn": "2026-08-10",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0354",
+    "itemId": "I0474",
+    "claimedOn": "2026-08-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0355",
+    "itemId": "I0475",
+    "claimedOn": "2026-08-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0356",
+    "itemId": "I0476",
+    "claimedOn": "2026-08-02",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0357",
+    "itemId": "I0478",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0358",
+    "itemId": "I0479",
+    "claimedOn": "2026-08-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0359",
+    "itemId": "I0480",
+    "claimedOn": "2026-08-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0360",
+    "itemId": "I0482",
+    "claimedOn": "2026-08-22",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0361",
+    "itemId": "I0484",
+    "claimedOn": "2026-07-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0362",
+    "itemId": "I0485",
+    "claimedOn": "2026-09-29",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0363",
+    "itemId": "I0486",
+    "claimedOn": "2026-08-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0364",
+    "itemId": "I0487",
+    "claimedOn": "2026-07-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0365",
+    "itemId": "I0488",
+    "claimedOn": "2026-08-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0366",
+    "itemId": "I0490",
+    "claimedOn": "2026-09-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0367",
+    "itemId": "I0492",
+    "claimedOn": "2026-07-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0368",
+    "itemId": "I0492",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0369",
+    "itemId": "I0493",
+    "claimedOn": "2026-09-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0370",
+    "itemId": "I0494",
+    "claimedOn": "2026-08-17",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0371",
+    "itemId": "I0498",
+    "claimedOn": "2026-10-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0372",
+    "itemId": "I0499",
+    "claimedOn": "2026-08-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0373",
+    "itemId": "I0501",
+    "claimedOn": "2026-09-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0374",
+    "itemId": "I0502",
+    "claimedOn": "2026-08-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0375",
+    "itemId": "I0504",
+    "claimedOn": "2026-08-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0376",
+    "itemId": "I0505",
+    "claimedOn": "2026-10-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0377",
+    "itemId": "I0506",
+    "claimedOn": "2026-09-30",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0378",
+    "itemId": "I0507",
+    "claimedOn": "2026-08-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0379",
+    "itemId": "I0507",
+    "claimedOn": "2026-08-06",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0380",
+    "itemId": "I0509",
+    "claimedOn": "2026-07-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0381",
+    "itemId": "I0510",
+    "claimedOn": "2026-07-29",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0382",
+    "itemId": "I0512",
+    "claimedOn": "2026-08-10",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0383",
+    "itemId": "I0512",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0384",
+    "itemId": "I0513",
+    "claimedOn": "2026-08-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0385",
+    "itemId": "I0514",
+    "claimedOn": "2026-09-12",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0386",
+    "itemId": "I0518",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0387",
+    "itemId": "I0519",
+    "claimedOn": "2026-07-22",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0388",
+    "itemId": "I0521",
+    "claimedOn": "2026-08-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0389",
+    "itemId": "I0522",
+    "claimedOn": "2026-09-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0390",
+    "itemId": "I0523",
+    "claimedOn": "2026-09-08",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0391",
+    "itemId": "I0524",
+    "claimedOn": "2026-09-08",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0392",
+    "itemId": "I0524",
+    "claimedOn": "2026-09-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0393",
+    "itemId": "I0525",
+    "claimedOn": "2026-09-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0394",
+    "itemId": "I0526",
+    "claimedOn": "2026-07-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0395",
+    "itemId": "I0527",
+    "claimedOn": "2026-09-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0396",
+    "itemId": "I0528",
+    "claimedOn": "2026-09-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0397",
+    "itemId": "I0529",
+    "claimedOn": "2026-08-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0398",
+    "itemId": "I0530",
+    "claimedOn": "2026-08-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0399",
+    "itemId": "I0532",
+    "claimedOn": "2026-08-22",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0400",
+    "itemId": "I0534",
+    "claimedOn": "2026-07-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0401",
+    "itemId": "I0534",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0402",
+    "itemId": "I0536",
+    "claimedOn": "2026-09-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0403",
+    "itemId": "I0537",
+    "claimedOn": "2026-08-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0404",
+    "itemId": "I0538",
+    "claimedOn": "2026-10-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0405",
+    "itemId": "I0539",
+    "claimedOn": "2026-07-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0406",
+    "itemId": "I0540",
+    "claimedOn": "2026-07-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0407",
+    "itemId": "I0541",
+    "claimedOn": "2026-08-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0408",
+    "itemId": "I0542",
+    "claimedOn": "2026-09-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0409",
+    "itemId": "I0543",
+    "claimedOn": "2026-09-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0410",
+    "itemId": "I0544",
+    "claimedOn": "2026-07-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0411",
+    "itemId": "I0545",
+    "claimedOn": "2026-07-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0412",
+    "itemId": "I0546",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0413",
+    "itemId": "I0547",
+    "claimedOn": "2026-09-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0414",
+    "itemId": "I0548",
+    "claimedOn": "2026-09-24",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0415",
+    "itemId": "I0550",
+    "claimedOn": "2026-07-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0416",
+    "itemId": "I0550",
+    "claimedOn": "2026-07-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0417",
+    "itemId": "I0552",
+    "claimedOn": "2026-09-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0418",
+    "itemId": "I0553",
+    "claimedOn": "2026-08-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0419",
+    "itemId": "I0554",
+    "claimedOn": "2026-10-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0420",
+    "itemId": "I0557",
+    "claimedOn": "2026-08-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0421",
+    "itemId": "I0558",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0422",
+    "itemId": "I0559",
+    "claimedOn": "2026-09-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0423",
+    "itemId": "I0560",
+    "claimedOn": "2026-09-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0424",
+    "itemId": "I0561",
+    "claimedOn": "2026-08-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0425",
+    "itemId": "I0562",
+    "claimedOn": "2026-09-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0426",
+    "itemId": "I0564",
+    "claimedOn": "2026-09-06",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0427",
+    "itemId": "I0565",
+    "claimedOn": "2026-09-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0428",
+    "itemId": "I0566",
+    "claimedOn": "2026-08-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0429",
+    "itemId": "I0569",
+    "claimedOn": "2026-08-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0430",
+    "itemId": "I0571",
+    "claimedOn": "2026-08-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0431",
+    "itemId": "I0572",
+    "claimedOn": "2026-09-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0432",
+    "itemId": "I0573",
+    "claimedOn": "2026-08-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0433",
+    "itemId": "I0574",
+    "claimedOn": "2026-07-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0434",
+    "itemId": "I0575",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0435",
+    "itemId": "I0576",
+    "claimedOn": "2026-07-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0436",
+    "itemId": "I0577",
+    "claimedOn": "2026-08-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0437",
+    "itemId": "I0577",
+    "claimedOn": "2026-08-24",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0438",
+    "itemId": "I0578",
+    "claimedOn": "2026-09-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0439",
+    "itemId": "I0579",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0440",
+    "itemId": "I0581",
+    "claimedOn": "2026-08-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0441",
+    "itemId": "I0582",
+    "claimedOn": "2026-07-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0442",
+    "itemId": "I0583",
+    "claimedOn": "2026-09-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0443",
+    "itemId": "I0583",
+    "claimedOn": "2026-10-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0444",
+    "itemId": "I0584",
+    "claimedOn": "2026-08-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0445",
+    "itemId": "I0585",
+    "claimedOn": "2026-07-10",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0446",
+    "itemId": "I0586",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0447",
+    "itemId": "I0588",
+    "claimedOn": "2026-07-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0448",
+    "itemId": "I0589",
+    "claimedOn": "2026-07-12",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0449",
+    "itemId": "I0590",
+    "claimedOn": "2026-07-25",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0450",
+    "itemId": "I0591",
+    "claimedOn": "2026-09-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0451",
+    "itemId": "I0592",
+    "claimedOn": "2026-07-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0452",
+    "itemId": "I0593",
+    "claimedOn": "2026-09-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0453",
+    "itemId": "I0594",
+    "claimedOn": "2026-10-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0454",
+    "itemId": "I0596",
+    "claimedOn": "2026-08-17",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0455",
+    "itemId": "I0597",
+    "claimedOn": "2026-08-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0456",
+    "itemId": "I0598",
+    "claimedOn": "2026-09-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0457",
+    "itemId": "I0599",
+    "claimedOn": "2026-07-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0458",
+    "itemId": "I0599",
+    "claimedOn": "2026-07-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0459",
+    "itemId": "I0600",
+    "claimedOn": "2026-07-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0460",
+    "itemId": "I0602",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0461",
+    "itemId": "I0603",
+    "claimedOn": "2026-09-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0462",
+    "itemId": "I0605",
+    "claimedOn": "2026-08-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0463",
+    "itemId": "I0606",
+    "claimedOn": "2026-08-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0464",
+    "itemId": "I0607",
+    "claimedOn": "2026-09-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0465",
+    "itemId": "I0608",
+    "claimedOn": "2026-09-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0466",
+    "itemId": "I0609",
+    "claimedOn": "2026-08-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0467",
+    "itemId": "I0610",
+    "claimedOn": "2026-07-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0468",
+    "itemId": "I0610",
+    "claimedOn": "2026-07-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0469",
+    "itemId": "I0611",
+    "claimedOn": "2026-09-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0470",
+    "itemId": "I0612",
+    "claimedOn": "2026-07-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0471",
+    "itemId": "I0613",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0472",
+    "itemId": "I0614",
+    "claimedOn": "2026-08-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0473",
+    "itemId": "I0615",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0474",
+    "itemId": "I0617",
+    "claimedOn": "2026-08-19",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0475",
+    "itemId": "I0617",
+    "claimedOn": "2026-08-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0476",
+    "itemId": "I0618",
+    "claimedOn": "2026-08-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0477",
+    "itemId": "I0619",
+    "claimedOn": "2026-08-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0478",
+    "itemId": "I0620",
+    "claimedOn": "2026-08-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0479",
+    "itemId": "I0621",
+    "claimedOn": "2026-09-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0480",
+    "itemId": "I0622",
+    "claimedOn": "2026-09-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0481",
+    "itemId": "I0623",
+    "claimedOn": "2026-07-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0482",
+    "itemId": "I0624",
+    "claimedOn": "2026-09-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0483",
+    "itemId": "I0626",
+    "claimedOn": "2026-07-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0484",
+    "itemId": "I0626",
+    "claimedOn": "2026-07-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0485",
+    "itemId": "I0627",
+    "claimedOn": "2026-09-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0486",
+    "itemId": "I0628",
+    "claimedOn": "2026-09-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0487",
+    "itemId": "I0629",
+    "claimedOn": "2026-07-31",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0488",
+    "itemId": "I0629",
+    "claimedOn": "2026-08-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0489",
+    "itemId": "I0631",
+    "claimedOn": "2026-08-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0490",
+    "itemId": "I0632",
+    "claimedOn": "2026-08-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0491",
+    "itemId": "I0634",
+    "claimedOn": "2026-08-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0492",
+    "itemId": "I0635",
+    "claimedOn": "2026-07-31",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0493",
+    "itemId": "I0636",
+    "claimedOn": "2026-08-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0494",
+    "itemId": "I0636",
+    "claimedOn": "2026-08-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0495",
+    "itemId": "I0637",
+    "claimedOn": "2026-07-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0496",
+    "itemId": "I0640",
+    "claimedOn": "2026-09-03",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0497",
+    "itemId": "I0640",
+    "claimedOn": "2026-09-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0498",
+    "itemId": "I0641",
+    "claimedOn": "2026-07-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0499",
+    "itemId": "I0642",
+    "claimedOn": "2026-09-12",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0500",
+    "itemId": "I0643",
+    "claimedOn": "2026-07-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0501",
+    "itemId": "I0644",
+    "claimedOn": "2026-07-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0502",
+    "itemId": "I0645",
+    "claimedOn": "2026-07-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0503",
+    "itemId": "I0647",
+    "claimedOn": "2026-07-09",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0504",
+    "itemId": "I0648",
+    "claimedOn": "2026-09-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0505",
+    "itemId": "I0652",
+    "claimedOn": "2026-07-16",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0506",
+    "itemId": "I0653",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0507",
+    "itemId": "I0654",
+    "claimedOn": "2026-09-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0508",
+    "itemId": "I0655",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0509",
+    "itemId": "I0657",
+    "claimedOn": "2026-09-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0510",
+    "itemId": "I0658",
+    "claimedOn": "2026-08-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0511",
+    "itemId": "I0660",
+    "claimedOn": "2026-07-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0512",
+    "itemId": "I0661",
+    "claimedOn": "2026-10-06",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0513",
+    "itemId": "I0662",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0514",
+    "itemId": "I0663",
+    "claimedOn": "2026-09-22",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0515",
+    "itemId": "I0664",
+    "claimedOn": "2026-08-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0516",
+    "itemId": "I0666",
+    "claimedOn": "2026-09-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0517",
+    "itemId": "I0669",
+    "claimedOn": "2026-08-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0518",
+    "itemId": "I0670",
+    "claimedOn": "2026-08-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0519",
+    "itemId": "I0672",
+    "claimedOn": "2026-09-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0520",
+    "itemId": "I0673",
+    "claimedOn": "2026-10-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0521",
+    "itemId": "I0673",
+    "claimedOn": "2026-10-02",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0522",
+    "itemId": "I0675",
+    "claimedOn": "2026-08-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0523",
+    "itemId": "I0676",
+    "claimedOn": "2026-07-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0524",
+    "itemId": "I0677",
+    "claimedOn": "2026-08-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0525",
+    "itemId": "I0678",
+    "claimedOn": "2026-09-06",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0526",
+    "itemId": "I0679",
+    "claimedOn": "2026-08-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0527",
+    "itemId": "I0680",
+    "claimedOn": "2026-07-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0528",
+    "itemId": "I0682",
+    "claimedOn": "2026-07-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0529",
+    "itemId": "I0683",
+    "claimedOn": "2026-09-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0530",
+    "itemId": "I0685",
+    "claimedOn": "2026-08-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0531",
+    "itemId": "I0686",
+    "claimedOn": "2026-07-24",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0532",
+    "itemId": "I0686",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0533",
+    "itemId": "I0687",
+    "claimedOn": "2026-07-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0534",
+    "itemId": "I0689",
+    "claimedOn": "2026-07-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0535",
+    "itemId": "I0690",
+    "claimedOn": "2026-07-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0536",
+    "itemId": "I0691",
+    "claimedOn": "2026-08-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0537",
+    "itemId": "I0693",
+    "claimedOn": "2026-08-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0538",
+    "itemId": "I0695",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0539",
+    "itemId": "I0696",
+    "claimedOn": "2026-08-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0540",
+    "itemId": "I0697",
+    "claimedOn": "2026-08-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0541",
+    "itemId": "I0698",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0542",
+    "itemId": "I0699",
+    "claimedOn": "2026-08-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0543",
+    "itemId": "I0700",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0544",
+    "itemId": "I0701",
+    "claimedOn": "2026-08-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0545",
+    "itemId": "I0702",
+    "claimedOn": "2026-07-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0546",
+    "itemId": "I0703",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0547",
+    "itemId": "I0704",
+    "claimedOn": "2026-09-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0548",
+    "itemId": "I0706",
+    "claimedOn": "2026-07-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0549",
+    "itemId": "I0707",
+    "claimedOn": "2026-09-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0550",
+    "itemId": "I0709",
+    "claimedOn": "2026-07-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0551",
+    "itemId": "I0713",
+    "claimedOn": "2026-09-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0552",
+    "itemId": "I0714",
+    "claimedOn": "2026-07-16",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0553",
+    "itemId": "I0716",
+    "claimedOn": "2026-09-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0554",
+    "itemId": "I0717",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0555",
+    "itemId": "I0718",
+    "claimedOn": "2026-07-24",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0556",
+    "itemId": "I0718",
+    "claimedOn": "2026-07-31",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0557",
+    "itemId": "I0720",
+    "claimedOn": "2026-08-09",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0558",
+    "itemId": "I0721",
+    "claimedOn": "2026-07-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0559",
+    "itemId": "I0722",
+    "claimedOn": "2026-07-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0560",
+    "itemId": "I0724",
+    "claimedOn": "2026-09-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0561",
+    "itemId": "I0726",
+    "claimedOn": "2026-09-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0562",
+    "itemId": "I0727",
+    "claimedOn": "2026-08-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0563",
+    "itemId": "I0728",
+    "claimedOn": "2026-09-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0564",
+    "itemId": "I0729",
+    "claimedOn": "2026-08-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0565",
+    "itemId": "I0731",
+    "claimedOn": "2026-08-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0566",
+    "itemId": "I0731",
+    "claimedOn": "2026-08-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0567",
+    "itemId": "I0733",
+    "claimedOn": "2026-07-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0568",
+    "itemId": "I0734",
+    "claimedOn": "2026-08-12",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0569",
+    "itemId": "I0735",
+    "claimedOn": "2026-07-29",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0570",
+    "itemId": "I0737",
+    "claimedOn": "2026-08-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0571",
+    "itemId": "I0738",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0572",
+    "itemId": "I0739",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0573",
+    "itemId": "I0740",
+    "claimedOn": "2026-07-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0574",
+    "itemId": "I0741",
+    "claimedOn": "2026-10-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0575",
+    "itemId": "I0741",
+    "claimedOn": "2026-10-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0576",
+    "itemId": "I0742",
+    "claimedOn": "2026-10-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0577",
+    "itemId": "I0744",
+    "claimedOn": "2026-07-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0578",
+    "itemId": "I0745",
+    "claimedOn": "2026-07-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0579",
+    "itemId": "I0746",
+    "claimedOn": "2026-09-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0580",
+    "itemId": "I0747",
+    "claimedOn": "2026-08-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0581",
+    "itemId": "I0749",
+    "claimedOn": "2026-09-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0582",
+    "itemId": "I0750",
+    "claimedOn": "2026-09-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0583",
+    "itemId": "I0751",
+    "claimedOn": "2026-09-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0584",
+    "itemId": "I0752",
+    "claimedOn": "2026-08-26",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0585",
+    "itemId": "I0753",
+    "claimedOn": "2026-08-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0586",
+    "itemId": "I0756",
+    "claimedOn": "2026-08-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0587",
+    "itemId": "I0758",
+    "claimedOn": "2026-07-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0588",
+    "itemId": "I0759",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0589",
+    "itemId": "I0760",
+    "claimedOn": "2026-09-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0590",
+    "itemId": "I0761",
+    "claimedOn": "2026-07-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0591",
+    "itemId": "I0762",
+    "claimedOn": "2026-09-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0592",
+    "itemId": "I0765",
+    "claimedOn": "2026-09-08",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0593",
+    "itemId": "I0766",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0594",
+    "itemId": "I0767",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0595",
+    "itemId": "I0768",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0596",
+    "itemId": "I0771",
+    "claimedOn": "2026-07-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0597",
+    "itemId": "I0773",
+    "claimedOn": "2026-07-30",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0598",
+    "itemId": "I0774",
+    "claimedOn": "2026-09-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0599",
+    "itemId": "I0775",
+    "claimedOn": "2026-09-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0600",
+    "itemId": "I0776",
+    "claimedOn": "2026-08-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0601",
+    "itemId": "I0777",
+    "claimedOn": "2026-08-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0602",
+    "itemId": "I0778",
+    "claimedOn": "2026-07-26",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0603",
+    "itemId": "I0779",
+    "claimedOn": "2026-08-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0604",
+    "itemId": "I0780",
+    "claimedOn": "2026-09-10",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0605",
+    "itemId": "I0780",
+    "claimedOn": "2026-09-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0606",
+    "itemId": "I0781",
+    "claimedOn": "2026-09-16",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0607",
+    "itemId": "I0782",
+    "claimedOn": "2026-08-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0608",
+    "itemId": "I0783",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0609",
+    "itemId": "I0784",
+    "claimedOn": "2026-07-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0610",
+    "itemId": "I0785",
+    "claimedOn": "2026-07-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0611",
+    "itemId": "I0786",
+    "claimedOn": "2026-07-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0612",
+    "itemId": "I0787",
+    "claimedOn": "2026-07-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0613",
+    "itemId": "I0790",
+    "claimedOn": "2026-08-20",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0614",
+    "itemId": "I0791",
+    "claimedOn": "2026-07-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0615",
+    "itemId": "I0794",
+    "claimedOn": "2026-08-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0616",
+    "itemId": "I0795",
+    "claimedOn": "2026-07-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0617",
+    "itemId": "I0796",
+    "claimedOn": "2026-08-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0618",
+    "itemId": "I0797",
+    "claimedOn": "2026-07-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0619",
+    "itemId": "I0798",
+    "claimedOn": "2026-07-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0620",
+    "itemId": "I0799",
+    "claimedOn": "2026-09-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0621",
+    "itemId": "I0799",
+    "claimedOn": "2026-09-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0622",
+    "itemId": "I0800",
+    "claimedOn": "2026-08-19",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0623",
+    "itemId": "I0801",
+    "claimedOn": "2026-09-20",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0624",
+    "itemId": "I0801",
+    "claimedOn": "2026-09-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0625",
+    "itemId": "I0802",
+    "claimedOn": "2026-07-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0626",
+    "itemId": "I0803",
+    "claimedOn": "2026-09-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0627",
+    "itemId": "I0804",
+    "claimedOn": "2026-09-14",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0628",
+    "itemId": "I0805",
+    "claimedOn": "2026-08-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0629",
+    "itemId": "I0806",
+    "claimedOn": "2026-07-04",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0630",
+    "itemId": "I0806",
+    "claimedOn": "2026-07-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0631",
+    "itemId": "I0807",
+    "claimedOn": "2026-07-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0632",
+    "itemId": "I0809",
+    "claimedOn": "2026-07-31",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0633",
+    "itemId": "I0810",
+    "claimedOn": "2026-08-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0634",
+    "itemId": "I0813",
+    "claimedOn": "2026-07-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0635",
+    "itemId": "I0815",
+    "claimedOn": "2026-07-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0636",
+    "itemId": "I0815",
+    "claimedOn": "2026-07-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0637",
+    "itemId": "I0816",
+    "claimedOn": "2026-08-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0638",
+    "itemId": "I0817",
+    "claimedOn": "2026-08-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0639",
+    "itemId": "I0818",
+    "claimedOn": "2026-08-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0640",
+    "itemId": "I0820",
+    "claimedOn": "2026-09-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0641",
+    "itemId": "I0821",
+    "claimedOn": "2026-09-19",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0642",
+    "itemId": "I0822",
+    "claimedOn": "2026-09-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0643",
+    "itemId": "I0823",
+    "claimedOn": "2026-09-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0644",
+    "itemId": "I0826",
+    "claimedOn": "2026-07-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0645",
+    "itemId": "I0827",
+    "claimedOn": "2026-10-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0646",
+    "itemId": "I0829",
+    "claimedOn": "2026-07-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0647",
+    "itemId": "I0830",
+    "claimedOn": "2026-07-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0648",
+    "itemId": "I0831",
+    "claimedOn": "2026-09-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0649",
+    "itemId": "I0833",
+    "claimedOn": "2026-08-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0650",
+    "itemId": "I0834",
+    "claimedOn": "2026-09-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0651",
+    "itemId": "I0835",
+    "claimedOn": "2026-08-08",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0652",
+    "itemId": "I0837",
+    "claimedOn": "2026-08-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0653",
+    "itemId": "I0838",
+    "claimedOn": "2026-08-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0654",
+    "itemId": "I0841",
+    "claimedOn": "2026-10-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0655",
+    "itemId": "I0843",
+    "claimedOn": "2026-08-26",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0656",
+    "itemId": "I0845",
+    "claimedOn": "2026-09-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0657",
+    "itemId": "I0846",
+    "claimedOn": "2026-08-20",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0658",
+    "itemId": "I0848",
+    "claimedOn": "2026-07-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0659",
+    "itemId": "I0849",
+    "claimedOn": "2026-09-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0660",
+    "itemId": "I0850",
+    "claimedOn": "2026-08-17",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0661",
+    "itemId": "I0851",
+    "claimedOn": "2026-09-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0662",
+    "itemId": "I0852",
+    "claimedOn": "2026-08-09",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0663",
+    "itemId": "I0853",
+    "claimedOn": "2026-08-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0664",
+    "itemId": "I0854",
+    "claimedOn": "2026-09-20",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0665",
+    "itemId": "I0856",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0666",
+    "itemId": "I0857",
+    "claimedOn": "2026-08-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0667",
+    "itemId": "I0858",
+    "claimedOn": "2026-07-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0668",
+    "itemId": "I0860",
+    "claimedOn": "2026-09-02",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0669",
+    "itemId": "I0862",
+    "claimedOn": "2026-09-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0670",
+    "itemId": "I0862",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0671",
+    "itemId": "I0863",
+    "claimedOn": "2026-08-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0672",
+    "itemId": "I0865",
+    "claimedOn": "2026-09-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0673",
+    "itemId": "I0866",
+    "claimedOn": "2026-07-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0674",
+    "itemId": "I0867",
+    "claimedOn": "2026-07-16",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0675",
+    "itemId": "I0868",
+    "claimedOn": "2026-08-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0676",
+    "itemId": "I0869",
+    "claimedOn": "2026-07-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0677",
+    "itemId": "I0869",
+    "claimedOn": "2026-07-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0678",
+    "itemId": "I0870",
+    "claimedOn": "2026-09-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0679",
+    "itemId": "I0871",
+    "claimedOn": "2026-07-12",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0680",
+    "itemId": "I0872",
+    "claimedOn": "2026-09-06",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0681",
+    "itemId": "I0873",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0682",
+    "itemId": "I0874",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0683",
+    "itemId": "I0875",
+    "claimedOn": "2026-08-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0684",
+    "itemId": "I0876",
+    "claimedOn": "2026-09-19",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0685",
+    "itemId": "I0877",
+    "claimedOn": "2026-09-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0686",
+    "itemId": "I0878",
+    "claimedOn": "2026-08-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0687",
+    "itemId": "I0879",
+    "claimedOn": "2026-07-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0688",
+    "itemId": "I0881",
+    "claimedOn": "2026-08-01",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0689",
+    "itemId": "I0881",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0690",
+    "itemId": "I0882",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0691",
+    "itemId": "I0883",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0692",
+    "itemId": "I0885",
+    "claimedOn": "2026-07-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0693",
+    "itemId": "I0886",
+    "claimedOn": "2026-08-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0694",
+    "itemId": "I0888",
+    "claimedOn": "2026-10-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0695",
+    "itemId": "I0890",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0696",
+    "itemId": "I0892",
+    "claimedOn": "2026-09-23",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0697",
+    "itemId": "I0893",
+    "claimedOn": "2026-08-11",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0698",
+    "itemId": "I0895",
+    "claimedOn": "2026-08-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0699",
+    "itemId": "I0896",
+    "claimedOn": "2026-07-18",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0700",
+    "itemId": "I0897",
+    "claimedOn": "2026-07-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0701",
+    "itemId": "I0898",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0702",
+    "itemId": "I0901",
+    "claimedOn": "2026-09-15",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0703",
+    "itemId": "I0902",
+    "claimedOn": "2026-07-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0704",
+    "itemId": "I0904",
+    "claimedOn": "2026-07-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0705",
+    "itemId": "I0906",
+    "claimedOn": "2026-07-26",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0706",
+    "itemId": "I0906",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0707",
+    "itemId": "I0907",
+    "claimedOn": "2026-09-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0708",
+    "itemId": "I0909",
+    "claimedOn": "2026-09-02",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0709",
+    "itemId": "I0910",
+    "claimedOn": "2026-07-17",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0710",
+    "itemId": "I0911",
+    "claimedOn": "2026-09-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0711",
+    "itemId": "I0912",
+    "claimedOn": "2026-09-16",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0712",
+    "itemId": "I0915",
+    "claimedOn": "2026-08-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0713",
+    "itemId": "I0916",
+    "claimedOn": "2026-07-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0714",
+    "itemId": "I0917",
+    "claimedOn": "2026-07-26",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0715",
+    "itemId": "I0919",
+    "claimedOn": "2026-08-05",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0716",
+    "itemId": "I0920",
+    "claimedOn": "2026-07-22",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0717",
+    "itemId": "I0921",
+    "claimedOn": "2026-08-29",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0718",
+    "itemId": "I0922",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0719",
+    "itemId": "I0924",
+    "claimedOn": "2026-08-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0720",
+    "itemId": "I0926",
+    "claimedOn": "2026-07-23",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0721",
+    "itemId": "I0927",
+    "claimedOn": "2026-08-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0722",
+    "itemId": "I0928",
+    "claimedOn": "2026-07-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0723",
+    "itemId": "I0929",
+    "claimedOn": "2026-09-20",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0724",
+    "itemId": "I0930",
+    "claimedOn": "2026-09-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0725",
+    "itemId": "I0932",
+    "claimedOn": "2026-09-21",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0726",
+    "itemId": "I0933",
+    "claimedOn": "2026-09-12",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0727",
+    "itemId": "I0934",
+    "claimedOn": "2026-09-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0728",
+    "itemId": "I0935",
+    "claimedOn": "2026-09-08",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0729",
+    "itemId": "I0937",
+    "claimedOn": "2026-08-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0730",
+    "itemId": "I0939",
+    "claimedOn": "2026-09-20",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0731",
+    "itemId": "I0940",
+    "claimedOn": "2026-08-15",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0732",
+    "itemId": "I0944",
+    "claimedOn": "2026-10-09",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0733",
+    "itemId": "I0945",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0734",
+    "itemId": "I0946",
+    "claimedOn": "2026-07-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0735",
+    "itemId": "I0947",
+    "claimedOn": "2026-09-04",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0736",
+    "itemId": "I0949",
+    "claimedOn": "2026-09-13",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0737",
+    "itemId": "I0950",
+    "claimedOn": "2026-09-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0738",
+    "itemId": "I0951",
+    "claimedOn": "2026-07-06",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0739",
+    "itemId": "I0952",
+    "claimedOn": "2026-07-16",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0740",
+    "itemId": "I0954",
+    "claimedOn": "2026-07-18",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0741",
+    "itemId": "I0956",
+    "claimedOn": "2026-08-05",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0742",
+    "itemId": "I0957",
+    "claimedOn": "2026-09-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0743",
+    "itemId": "I0958",
+    "claimedOn": "2026-09-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0744",
+    "itemId": "I0960",
+    "claimedOn": "2026-09-28",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0745",
+    "itemId": "I0961",
+    "claimedOn": "2026-08-17",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0746",
+    "itemId": "I0962",
+    "claimedOn": "2026-07-25",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0747",
+    "itemId": "I0964",
+    "claimedOn": "2026-07-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0748",
+    "itemId": "I0966",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0749",
+    "itemId": "I0967",
+    "claimedOn": "2026-07-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0750",
+    "itemId": "I0968",
+    "claimedOn": "2026-09-07",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0751",
+    "itemId": "I0969",
+    "claimedOn": "2026-08-24",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0752",
+    "itemId": "I0970",
+    "claimedOn": "2026-09-25",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0753",
+    "itemId": "I0971",
+    "claimedOn": "2026-09-27",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0754",
+    "itemId": "I0973",
+    "claimedOn": "2026-09-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0755",
+    "itemId": "I0974",
+    "claimedOn": "2026-08-28",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0756",
+    "itemId": "I0975",
+    "claimedOn": "2026-07-30",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0757",
+    "itemId": "I0976",
+    "claimedOn": "2026-07-10",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0758",
+    "itemId": "I0979",
+    "claimedOn": "2026-07-07",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0759",
+    "itemId": "I0980",
+    "claimedOn": "2026-08-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0760",
+    "itemId": "I0981",
+    "claimedOn": "2026-07-11",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0761",
+    "itemId": "I0982",
+    "claimedOn": "2026-09-29",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0762",
+    "itemId": "I0983",
+    "claimedOn": "2026-07-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0763",
+    "itemId": "I0984",
+    "claimedOn": "2026-09-17",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0764",
+    "itemId": "I0985",
+    "claimedOn": "2026-09-26",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0765",
+    "itemId": "I0986",
+    "claimedOn": "2026-09-01",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0766",
+    "itemId": "I0991",
+    "claimedOn": "2026-08-27",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0767",
+    "itemId": "I0991",
+    "claimedOn": "2026-08-30",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0768",
+    "itemId": "I0993",
+    "claimedOn": "2026-09-21",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0769",
+    "itemId": "I0996",
+    "claimedOn": "2026-08-14",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0770",
+    "itemId": "I0997",
+    "claimedOn": "2026-07-13",
+    "decision": "Rejected"
+  },
+  {
+    "_id": "C0771",
+    "itemId": "I0998",
+    "claimedOn": "2026-09-03",
+    "decision": "Approved"
+  },
+  {
+    "_id": "C0772",
+    "itemId": "I0999",
+    "claimedOn": "2026-09-30",
+    "decision": "Rejected"
+  }
+]

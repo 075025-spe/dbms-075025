@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "S01",
+    "name": "Rajiv Chowk"
+  },
+  {
+    "_id": "S02",
+    "name": "Kashmere Gate"
+  },
+  {
+    "_id": "S03",
+    "name": "Hauz Khas"
+  },
+  {
+    "_id": "S04",
+    "name": "New Delhi"
+  },
+  {
+    "_id": "S05",
+    "name": "Mandi House"
+  },
+  {
+    "_id": "S06",
+    "name": "Central Secretariat"
+  },
+  {
+    "_id": "S07",
+    "name": "INA"
+  },
+  {
+    "_id": "S08",
+    "name": "Botanical Garden"
+  },
+  {
+    "_id": "S09",
+    "name": "Janakpuri West"
+  },
+  {
+    "_id": "S10",
+    "name": "Lajpat Nagar"
+  }
+]
