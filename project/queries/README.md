@@ -7,11 +7,13 @@ From the project directory run `mongosh --file run.js` to initialise the isolate
 - [A1](A1.js) on Accounts
 - [queue](queue.js) on Accounts
 - [A2](A2.js) on Accounts
-- [B1](B1.js) on Loans
 - [L1](L1.js) on Loans
+- [L2](L2.js) on Loans
 - [C1](C1.js) on Customers
 - [C2](C2.js) on Customers
 - [T1](T1.js) on Transactions
 - [T2](T2.js) on Transactions
 - [pairs](pairs.js) on Accounts
 - [G1](G1.js) on Accounts
+
+- [B1](B1.js) on Branches
