@@ -1,5 +1,7 @@
 # BankPulse | Retail banking operations
 
+[Dashboard](dashboard/) · [MongoDB result screenshots](output/Reports.md) · [Data dictionary](documentation/Data_dictionary.md) · [Cleaning log](documentation/Cleaning_validation_log.md)
+
 **Assignment 2 · Two business problems analysed with queries**  
 Harsh Sharma · 075025 · Database Management Systems · Individual submission
 
