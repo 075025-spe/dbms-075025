@@ -2,6 +2,16 @@
 
 **Harsh Sharma** · Enrollment No. **075025**
 
+## Submission guide
+
+| Work | Decision | Evidence |
+|---|---|---|
+| [Assignment 1 · MetroTrace](Assignment_1/) | Where should staff review unreturned items first? | [Results](Assignment_1/output/results.md) |
+| [Assignment 2 · BankPulse](Assignment_2/) | Which channel needs investigation and which month has the highest daily ATM demand? | [Pipelines](Assignment_2/queries/pipelines.json) · [Results](Assignment_2/output/) |
+| [Team project · Banking Analytics](project/) | Which branches should pilot a joint customer review? | [Dashboard gallery](project/Gallery.md) · [Presentation](project/Banking_Analytics.pptx) · [Ownership](project/TEAM.md) |
+
+Each folder contains setup instructions and validation evidence. Both banking analyses use simulated records. ChatGPT assisted with code, verification and documentation.
+
 ## [Assignment 1 · MongoDB Basics & Data Preparation](./Assignment_1/)
 
 ### MetroTrace — Delhi Metro lost and found
