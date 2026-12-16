@@ -12,14 +12,6 @@ These browser screenshots show reports generated from a fresh MongoDB 9.0.8 run 
 
 ![Active accounts by holder](A2.png)
 
-## B1 · Loan review backlog
-
-![Loan review backlog](B1.png)
-
-## L1 · Loan closure by origination year
-
-![Loan closure by origination year](L1.png)
-
 ## C1 · KYC exceptions
 
 ![KYC exceptions](C1.png)
@@ -36,6 +28,18 @@ These browser screenshots show reports generated from a fresh MongoDB 9.0.8 run 
 
 ![Daily ATM cash requirement](T2.png)
 
-## G1 · Joint review candidates
+## G1 · Branch Priority
 
-![Joint review candidates](G1.png)
+![Branch Priority](G1.png)
+
+## L2 · Loan closure by origination year
+
+![Loan closure by origination year](L2.png)
+
+## L1 · Loan review backlog
+
+![Loan review backlog](L1.png)
+
+## B1 · Branch servicing load
+
+![Branch servicing load](B1.png)
