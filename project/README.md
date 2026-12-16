@@ -1,8 +1,8 @@
-# Banking Analytics | Retail operations review
+# Group Project · Banking Analytics
 
 [Dashboard preview](dashboard/) · [MongoDB result screenshots](output/) · [Standalone queries](queries/) · [Documentation](documentation/)
 
-**BDMA team project** · [Course brief](https://adityadua.com/BDMA/assignments.html#project) · Synthetic teaching data
+**BDMA Group Project** · [Course brief](https://adityadua.com/BDMA/assignments.html#project) · Synthetic teaching data
 
 **Pilot coordinated reviews in Jaipur Central and Mumbai Fort.** Each has nine qualifying cases. Together they cover 30% of the 60 customer–branch pairs. A separate lending review should start at Pune Camp, which holds seven of 25 loans under review.
 
