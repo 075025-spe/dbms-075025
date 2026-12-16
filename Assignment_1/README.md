@@ -84,3 +84,6 @@ Rajiv Chowk holds 99 of the 493 open items in this simulation. Start the physica
 **Assignment:** 1 – MetroTrace Lost and Found Management System  
 **Student:** Harsh Sharma  
 **Roll Number:** 075025
+
+
+**AI disclosure** — ChatGPT assisted with documentation, submission preparation and verification checks.
