@@ -4641,106 +4641,6 @@
       "branches": 1
     }
   ],
-  "B1": [
-    {
-      "_id": "BR008",
-      "branch": "Pune Camp",
-      "loans": 28,
-      "reviews": 7
-    },
-    {
-      "_id": "BR009",
-      "branch": "Bengaluru MG Road",
-      "loans": 40,
-      "reviews": 4
-    },
-    {
-      "_id": "BR010",
-      "branch": "Chennai T Nagar",
-      "loans": 24,
-      "reviews": 4
-    },
-    {
-      "_id": "BR001",
-      "branch": "Connaught Place",
-      "loans": 24,
-      "reviews": 3
-    },
-    {
-      "_id": "BR006",
-      "branch": "Jaipur Central",
-      "loans": 31,
-      "reviews": 2
-    },
-    {
-      "_id": "BR007",
-      "branch": "Mumbai Fort",
-      "loans": 33,
-      "reviews": 2
-    },
-    {
-      "_id": "BR002",
-      "branch": "Karol Bagh",
-      "loans": 30,
-      "reviews": 1
-    },
-    {
-      "_id": "BR004",
-      "branch": "Noida Sector 18",
-      "loans": 26,
-      "reviews": 1
-    },
-    {
-      "_id": "BR005",
-      "branch": "Gurugram Cyber City",
-      "loans": 34,
-      "reviews": 1
-    },
-    {
-      "_id": "BR003",
-      "branch": "Dwarka",
-      "loans": 30,
-      "reviews": 0
-    }
-  ],
-  "L1": [
-    {
-      "_id": "2020",
-      "loans": 42,
-      "closed": 5,
-      "pct": 11.9
-    },
-    {
-      "_id": "2021",
-      "loans": 57,
-      "closed": 10,
-      "pct": 17.54
-    },
-    {
-      "_id": "2022",
-      "loans": 50,
-      "closed": 11,
-      "pct": 22.0
-    },
-    {
-      "_id": "2023",
-      "loans": 40,
-      "closed": 13,
-      "pct": 32.5
-    },
-    {
-      "_id": "2024",
-      "loans": 61,
-      "closed": 22,
-      "pct": 36.07
-    },
-    {
-      "_id": "2025",
-      "loans": 50,
-      "closed": 7,
-      "pct": 14.0
-    }
-  ],
   "C1": [
     {
       "_id": "Hyderabad",
@@ -5662,6 +5562,158 @@
       "_id": "BR001",
       "cases": 4,
       "branch": "Connaught Place"
+    }
+  ],
+  "L2": [
+    {
+      "_id": "2020",
+      "loans": 42,
+      "closed": 5,
+      "pct": 11.9
+    },
+    {
+      "_id": "2021",
+      "loans": 57,
+      "closed": 10,
+      "pct": 17.54
+    },
+    {
+      "_id": "2022",
+      "loans": 50,
+      "closed": 11,
+      "pct": 22.0
+    },
+    {
+      "_id": "2023",
+      "loans": 40,
+      "closed": 13,
+      "pct": 32.5
+    },
+    {
+      "_id": "2024",
+      "loans": 61,
+      "closed": 22,
+      "pct": 36.07
+    },
+    {
+      "_id": "2025",
+      "loans": 50,
+      "closed": 7,
+      "pct": 14.0
+    }
+  ],
+  "L1": [
+    {
+      "_id": "BR008",
+      "branch": "Pune Camp",
+      "loans": 28,
+      "reviews": 7
+    },
+    {
+      "_id": "BR009",
+      "branch": "Bengaluru MG Road",
+      "loans": 40,
+      "reviews": 4
+    },
+    {
+      "_id": "BR010",
+      "branch": "Chennai T Nagar",
+      "loans": 24,
+      "reviews": 4
+    },
+    {
+      "_id": "BR001",
+      "branch": "Connaught Place",
+      "loans": 24,
+      "reviews": 3
+    },
+    {
+      "_id": "BR006",
+      "branch": "Jaipur Central",
+      "loans": 31,
+      "reviews": 2
+    },
+    {
+      "_id": "BR007",
+      "branch": "Mumbai Fort",
+      "loans": 33,
+      "reviews": 2
+    },
+    {
+      "_id": "BR002",
+      "branch": "Karol Bagh",
+      "loans": 30,
+      "reviews": 1
+    },
+    {
+      "_id": "BR004",
+      "branch": "Noida Sector 18",
+      "loans": 26,
+      "reviews": 1
+    },
+    {
+      "_id": "BR005",
+      "branch": "Gurugram Cyber City",
+      "loans": 34,
+      "reviews": 1
+    },
+    {
+      "_id": "BR003",
+      "branch": "Dwarka",
+      "loans": 30,
+      "reviews": 0
+    }
+  ],
+  "B1": [
+    {
+      "_id": "BR003",
+      "branch": "Dwarka",
+      "active": 120
+    },
+    {
+      "_id": "BR007",
+      "branch": "Mumbai Fort",
+      "active": 119
+    },
+    {
+      "_id": "BR006",
+      "branch": "Jaipur Central",
+      "active": 115
+    },
+    {
+      "_id": "BR002",
+      "branch": "Karol Bagh",
+      "active": 112
+    },
+    {
+      "_id": "BR004",
+      "branch": "Noida Sector 18",
+      "active": 109
+    },
+    {
+      "_id": "BR005",
+      "branch": "Gurugram Cyber City",
+      "active": 109
+    },
+    {
+      "_id": "BR008",
+      "branch": "Pune Camp",
+      "active": 108
+    },
+    {
+      "_id": "BR010",
+      "branch": "Chennai T Nagar",
+      "active": 106
+    },
+    {
+      "_id": "BR009",
+      "branch": "Bengaluru MG Road",
+      "active": 98
+    },
+    {
+      "_id": "BR001",
+      "branch": "Connaught Place",
+      "active": 94
     }
   ]
 }

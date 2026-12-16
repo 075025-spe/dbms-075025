@@ -1,44 +1,36 @@
-db.getSiblingDB("Banking_Analytics").Loans.aggregate([
+printjson(db.getSiblingDB("Banking_Team_075025").getCollection("Branches").aggregate([
   {
     "$lookup": {
-      "from": "Branches",
+      "from": "Accounts",
       "localField": "branch_id",
       "foreignField": "branch_id",
-      "as": "ref"
+      "as": "accounts"
     }
   },
   {
-    "$unwind": "$ref"
-  },
-  {
-    "$group": {
+    "$project": {
       "_id": "$branch_id",
-      "branch": {
-        "$first": "$ref.branch_name"
-      },
-      "loans": {
-        "$sum": 1
-      },
-      "reviews": {
-        "$sum": {
-          "$cond": [
-            {
+      "branch": "$branch_name",
+      "active": {
+        "$size": {
+          "$filter": {
+            "input": "$accounts",
+            "as": "a",
+            "cond": {
               "$eq": [
-                "$loan_status",
-                "under_review"
+                "$$a.account_status",
+                "active"
               ]
-            },
-            1,
-            0
-          ]
+            }
+          }
         }
       }
     }
   },
   {
     "$sort": {
-      "reviews": -1,
+      "active": -1,
       "_id": 1
     }
   }
-]).toArray()
+]).toArray())

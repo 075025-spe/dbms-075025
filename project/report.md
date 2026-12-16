@@ -2,9 +2,9 @@
 
 Assumed portfolio reference 13 December 2026. Activity covers calendar 2025. All figures describe the synthetic sample. [Validation and temporal limitations](Data_Model.md) apply to every decision.
 
-## G1 · Which branches should pilot a joint review?
+## G1 · Branch Priority · Which branches should pilot a joint review?
 
-Whole group · Stakeholder: Regional operations director
+Whole group · Branch Priority · Stakeholder: Regional operations director
 
 **Jaipur Central and Mumbai Fort tie with 9 cases each.** Pilot both branches. Together they cover 18 of 60 cases (30%). Check customer IDs before contacting anyone.
 
@@ -29,7 +29,7 @@ At least two distinct signals at one branch. Repeated failures count once. A cus
 
 ## A1 · Where should Operations reconcile balances first?
 
-Harsh Sharma · 075025 · Stakeholder: Account operations lead
+Sambhav Mittal 075039 · Accounts · Stakeholder: Account operations lead
 
 **Jaipur Central holds ₹26.23 lakh across 13 flagged accounts.** Review the three closed balances separately. Start the dormant queue with A000380 at ₹349,194.37.
 
@@ -54,7 +54,7 @@ Group positive balance_inr by branch_id for dormant and closed account_status. S
 
 ## A2 · Who needs one relationship manager across branches?
 
-Harsh Sharma · 075025 · Stakeholder: Relationship manager
+Sambhav Mittal 075039 · Accounts · Stakeholder: Relationship manager
 
 **C00335 holds ₹12.70 lakh across five branches.** Start with C00335 and check for duplicate coverage. The ten largest holders represent 5.33% of active balances.
 
@@ -77,9 +77,9 @@ Sum active accounts per customer. The chart shows ten of 651 holders for a ten-s
 | C00592 | 4 | 912,743.41 | 3 |
 | C00281 | 4 | 881,427.39 | 3 |
 
-## B1 · Where is the largest loan review backlog?
+## L1 · Where is the largest loan review backlog?
 
-Branches and loans · Stakeholder: Lending operations manager
+Suyash Raj Sitlani 075046 · Loans · Stakeholder: Lending operations manager
 
 **Pune Camp has 7 of the 25 open reviews.** Inspect the seven files at Pune Camp first. Review dates are missing, so obtain queue age before moving staff.
 
@@ -87,7 +87,7 @@ Join Loans.branch_id to Branches.branch_id and count loan_status under_review. P
 
 Count under_review records by originating branch. Pune has 28 loans overall. Backlog size does not measure processing speed.
 
-[Pipeline](B1.js) · [Chart](B1.png) · [Controls](Checks.md)
+[Pipeline](L1.js) · [Chart](L1.png) · [Controls](Checks.md)
 
 | _id | branch | loans | reviews |
 |---|---|---|---|
@@ -102,9 +102,9 @@ Count under_review records by originating branch. Pune has 28 loans overall. Bac
 | BR005 | Gurugram Cyber City | 34 | 1 |
 | BR003 | Dwarka | 30 | 0 |
 
-## L1 · Which origination cohort merits a closure audit?
+## L2 · Which origination cohort merits a closure audit?
 
-Branches and loans · Stakeholder: Loan portfolio analyst
+Suyash Raj Sitlani 075046 · Loans · Stakeholder: Loan portfolio analyst
 
 **22 of 61 loans from 2024 are marked closed.** Check the 2024 cohort for product mix and coding differences before changing loan policy.
 
@@ -112,7 +112,7 @@ Group by the year of start_date and count closed loan_status. Minimum 40 loans l
 
 Closed records divided by all loans started that year, including reviews. All cohorts have ≥40 loans. No closure date or maturity is available.
 
-[Pipeline](L1.js) · [Chart](L1.png) · [Controls](Checks.md)
+[Pipeline](L2.js) · [Chart](L2.png) · [Controls](Checks.md)
 
 | _id | loans | closed | pct |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Closed records divided by all loans started that year, including reviews. All co
 
 ## C1 · Where should KYC follow-ups begin?
 
-Customers · Stakeholder: KYC team lead
+Piyush Deswal 075036 · Customers · Stakeholder: KYC team lead
 
 **Hyderabad leads by count, Delhi by rate.** Plan 17 checks in Hyderabad. Review Delhi separately, where 15 of 89 records (16.85%) lack verified status.
 
@@ -150,7 +150,7 @@ Pending plus rejected divided by all customers in each city. At least 80 records
 
 ## C2 · Which city needs the most onboarding support?
 
-Customers · Stakeholder: Customer service lead
+Piyush Deswal 075036 · Customers · Stakeholder: Customer service lead
 
 **Hyderabad has 16 new customers out of 125.** Plan onboarding in Hyderabad and a separate retention review for its 74 long-standing customers.
 
@@ -175,7 +175,7 @@ At 13 Dec 2026, 72 customers have under one year, 335 have one to under five yea
 
 ## T1 · Which channel needs a reliability review?
 
-Transactions · Stakeholder: Payment service manager
+Harsh Sharma 075025 · Transactions · Stakeholder: Payment service manager
 
 **UPI has the highest failure share at 4.52%.** Investigate UPI error logs first. Branches recorded 90 failures versus 88 on UPI but handled 104 more attempts.
 
@@ -195,7 +195,7 @@ Count failures by channel across every status. A floor of 1,000 caps the effect 
 
 ## T2 · Which month needs the highest daily ATM cash supply?
 
-Transactions · Stakeholder: Cash logistics manager
+Harsh Sharma 075025 · Transactions · Stakeholder: Cash logistics manager
 
 **February averaged ₹93,600 a day.** Stress-test daily replenishment against February. Use July for monthly funding planning at ₹2,723,421.11.
 
@@ -219,3 +219,25 @@ Filter transaction_type withdrawal, channel ATM and status success. Aggregate am
 | 2025-04 | 52 | 30 | 56,269.33 |
 | 2025-03 | 39 | 31 | 48,915.66 |
 | 2025-06 | 38 | 30 | 45,830.36 |
+
+
+## B1 · Branch servicing load
+
+Manjeet Kumar 075031 · Branches · Stakeholder: Branch operations manager
+
+At the 13 December 2026 reference date, join each branch to accounts by branch_id. Count only active accounts, including each account once. All ten branches together reconcile to 1,090 active accounts. Dwarka has 120 active accounts and Mumbai Fort has 119. Compare service visits and staff hours at both offices before changing staffing. The 1,090 active accounts indicate potential demand. A customer can hold several accounts. No visit or staffing data is available.
+
+[Pipeline](queries/B1.js) · [Chart](B1.png) · [Results](output/B1.png)
+
+| Branch | Active accounts |
+|---|---:|
+| Dwarka | 120 |
+| Mumbai Fort | 119 |
+| Jaipur Central | 115 |
+| Karol Bagh | 112 |
+| Noida Sector 18 | 109 |
+| Gurugram Cyber City | 109 |
+| Pune Camp | 108 |
+| Chennai T Nagar | 106 |
+| Bengaluru MG Road | 98 |
+| Connaught Place | 94 |

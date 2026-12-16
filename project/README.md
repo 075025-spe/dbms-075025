@@ -33,36 +33,33 @@ python dashboard.py --redis
 
 Open [the local dashboard](http://127.0.0.1:8075/) on the demonstration computer. The application validates MongoDB aggregates, writes one 24-hour Redis snapshot and reads it through /snapshot. The header identifies Redis or fallback mode. Restart the script to refresh. Only run against a local development cache. Use Ctrl+C to stop the server. Redis deployment requires separate testing on the presentation machine.
 
-4. Download [Dashboard.html](Dashboard.html) and open the saved file in a browser. The dashboard runs offline. Select a problem to view its chart and source figures. See [all nine screenshots](Gallery.md) if scripts are blocked.
+4. Download [Dashboard.html](Dashboard.html) and open the saved file in a browser. The dashboard runs offline. Select a problem to view its chart and source figures. See [all ten screenshots](Gallery.md) if scripts are blocked.
 
 ## Team
 
-The roster follows the Group 1 banking presentation. This proposed division of responsibilities needs team confirmation.
-
-| Member | Roll number | Problems | Presentation responsibility |
-|---|---|---|---|
-| Harsh Sharma | 075025 | A1, A2 | Reconcile inactive balances and group active accounts by holder |
-| Sambhav Mittal | 075039 | B1 | Explain the branch review queue and the Pune result |
-| Suyash Raj Sitlani | 075046 | L1 | Compare loan cohorts and explain differences in observation time |
-| Piyush Deswal | 075036 | C1, C2 | Explain the KYC denominator and tenure bands |
-| Manjeet Kumar | 075031 | T1, T2 | Reconcile attempted payments and daily ATM demand |
-| Whole group | All five | G1 | Explain the two-signal rule and the pilot decision |
-
-The course brief specifies teams of three or four. Confirm the five-person arrangement with the instructor before LMS submission.
+| Member | Roll number | Area | Problems | Presentation responsibility |
+|---|---|---|---|---|
+| Harsh Sharma | 075025 | Transactions | T1, T2 | Channel failures and daily ATM cash demand |
+| Sambhav Mittal | 075039 | Accounts | A1, A2 | Inactive balances and multi-branch account holders |
+| Suyash Raj Sitlani | 075046 | Loans | L1, L2 | Loan review backlog and closure share by cohort |
+| Piyush Deswal | 075036 | Customers | C1, C2 | KYC follow-up and new customers |
+| Manjeet Kumar | 075031 | Branches | B1 | Branch servicing load |
+| Whole group | All five | Branch Priority | G1 | Select branches for a joint review using the two-signal rule |
 
 ## Decision index
 
-| ID | Proposed owner | Business question | Query | Chart | Finding |
+| ID | Owner | Business question | Query | Chart | Finding |
 |---|---|---|---|---|---|
-| G1 | Whole group | Which branches should pilot a joint review? | [Run](G1.js) | [View](G1.png) | Jaipur Central and Mumbai Fort tie with 9 cases each |
-| A1 | Harsh Sharma 075025 | Where should Operations reconcile balances first? | [Run](A1.js) | [View](A1.png) | Jaipur Central holds ₹26.23 lakh across 13 flagged accounts |
-| A2 | Harsh Sharma 075025 | Who needs one relationship manager across branches? | [Run](A2.js) | [View](A2.png) | C00335 holds ₹12.70 lakh across five branches |
-| B1 | Sambhav Mittal 075039 | Where is the largest loan review backlog? | [Run](B1.js) | [View](B1.png) | Pune Camp has 7 of the 25 open reviews |
-| L1 | Suyash Raj Sitlani 075046 | Which origination cohort merits a closure audit? | [Run](L1.js) | [View](L1.png) | 22 of 61 loans from 2024 are marked closed |
-| C1 | Piyush Deswal 075036 | Where should KYC follow-ups begin? | [Run](C1.js) | [View](C1.png) | Hyderabad leads by count, Delhi by rate |
-| C2 | Piyush Deswal 075036 | Which city needs the most onboarding support? | [Run](C2.js) | [View](C2.png) | Hyderabad has 16 new customers out of 125 |
-| T1 | Manjeet Kumar 075031 | Which channel needs a reliability review? | [Run](T1.js) | [View](T1.png) | UPI has the highest failure share at 4.52% |
-| T2 | Manjeet Kumar 075031 | Which month needs the highest daily ATM cash supply? | [Run](T2.js) | [View](T2.png) | February averaged ₹93,600 a day |
+| G1 | Whole group · Branch Priority | Branch Priority · Which branches should pilot a joint review? | [Run](queries/G1.js) | [View](G1.png) | Jaipur Central and Mumbai Fort tie with 9 cases each |
+| A1 | Sambhav Mittal 075039 · Accounts | Where should Operations reconcile balances first? | [Run](queries/A1.js) | [View](A1.png) | Jaipur Central holds ₹26.23 lakh across 13 flagged accounts |
+| A2 | Sambhav Mittal 075039 · Accounts | Who needs one relationship manager across branches? | [Run](queries/A2.js) | [View](A2.png) | C00335 holds ₹12.70 lakh across five branches |
+| L1 | Suyash Raj Sitlani 075046 · Loans | Where is the largest loan review backlog? | [Run](queries/L1.js) | [View](L1.png) | Pune Camp has 7 of the 25 open reviews |
+| L2 | Suyash Raj Sitlani 075046 · Loans | Which origination cohort merits a closure audit? | [Run](queries/L2.js) | [View](L2.png) | 22 of 61 loans from 2024 are marked closed |
+| C1 | Piyush Deswal 075036 · Customers | Where should KYC follow-ups begin? | [Run](queries/C1.js) | [View](C1.png) | Hyderabad leads by count, Delhi by rate |
+| C2 | Piyush Deswal 075036 · Customers | Which city needs the most onboarding support? | [Run](queries/C2.js) | [View](C2.png) | Hyderabad has 16 new customers out of 125 |
+| T1 | Harsh Sharma 075025 · Transactions | Which channel needs a reliability review? | [Run](queries/T1.js) | [View](T1.png) | UPI has the highest failure share at 4.52% |
+| T2 | Harsh Sharma 075025 · Transactions | Which month needs the highest daily ATM cash supply? | [Run](queries/T2.js) | [View](T2.png) | February averaged ₹93,600 a day |
+| B1 | Manjeet Kumar 075031 · Branches | Which branches carry the largest servicing load? | [Run](queries/B1.js) | [View](B1.png) | Dwarka has 120 active accounts and Mumbai Fort has 119 |
 
 ## Reading the figures
 

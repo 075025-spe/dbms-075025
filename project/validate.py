@@ -65,10 +65,10 @@ for key,field,status in [('A1','branch_id',False),('A2','customer_id',True)]:
   b=groups[r['_id']]
   assert len(b)==r['accounts'] and sum(cents(x['balance_inr']) for x in b)==cents(r['INR'])
   if status:assert len(set(x['branch_id'] for x in b))==r['branches']
-for r in R['B1']:
+for r in R['L1']:
  b=[x for x in L.values() if x['branch_id']==r['_id']]
  assert len(b)==r['loans'] and sum(x['loan_status']=='under_review' for x in b)==r['reviews']
-for r in R['L1']:
+for r in R['L2']:
  b=[x for x in L.values() if x['start_date'][:4]==r['_id']]
  assert len(b)==r['loans'] and sum(x['loan_status']=='closed' for x in b)==r['closed']
 for r in R['C1']:
@@ -84,5 +84,7 @@ import calendar
 for r in R['T2']:
  b=[x for x in T.values() if x['transaction_date'][:7]==r['_id'] and (x['status'],x['channel'],x['transaction_type'])==('success','ATM','withdrawal')]
  assert len(b)==r['withdrawals'] and sum(cents(x['amount_inr']) for x in b)==r['paise'] and calendar.monthrange(2025,int(r['_id'][5:]))[1]==r['days']
-print('PASS: all nine analyses agree with the independent row scans.')
-
+assert len(R['B1'])==len(set(x['branch_id'] for x in A.values()))==10
+for r in R['B1']:
+ assert r['active']==sum(x['account_status']=='active' and x['branch_id']==r['_id'] for x in A.values())
+print('PASS: all ten analyses agree with the independent row scans.')

@@ -3,7 +3,7 @@
 </style><header><small id=mode>MongoDB • Offline snapshot</small><b>Banking Analytics</b> &nbsp; / &nbsp; Operations review</header>
 <main><nav id=nav></nav><article id=view></article><footer>Synthetic data · Portfolio reference 13 December 2026 · Transaction activity January–December 2025 · INR · 1 lakh = 100,000<br>Source: Banking_Analytics aggregates. Select a view to change population. The table includes the supporting counts.</footer></main>
 <script>
-const data=__DATA__, M=__MODEL__, titles=['Group','Balances','Coverage','Backlog','Loans','KYC','Tenure','Channels','ATM'], fmt=n=>typeof n==='number'?n.toLocaleString('en-IN',{maximumFractionDigits:2}):n;
+const data=__DATA__, M=__MODEL__, titles=['Priority','Balances','Coverage','Backlog','Loans','KYC','Tenure','Channels','ATM','Servicing'], fmt=n=>typeof n==='number'?n.toLocaleString('en-IN',{maximumFractionDigits:2}):n;
 const labels={pct:'Share (%)',cases:'Cases',long:'5+ years',new:'Under 1 year',established:'1 to <5 years',_id:'Group',INR:'INR',dailyINR:'Daily INR',failurePct:'Failure (%)'};
 const safe=x=>String(fmt(x)).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 function show(i,alt=false){
