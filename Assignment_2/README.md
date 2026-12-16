@@ -34,4 +34,4 @@ The records were generated for coursework. Random outcomes can produce apparent 
 Run the [verification script](verify.py) to reproduce the cleaned dataset and check the totals against the MongoDB results.
 
 
-**AI disclosure** — ChatGPT assisted with documentation, submission preparation and verification checks.
+AI helped with analysis checks, documentation, the dashboard and GitHub uploads.
