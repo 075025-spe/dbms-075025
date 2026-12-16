@@ -8,9 +8,9 @@
 |---|---|---|
 | [Assignment 1 · MetroTrace](Assignment_1/) | Where should staff review unreturned items first? | [Results](Assignment_1/output/results.md) |
 | [Assignment 2 · BankPulse](Assignment_2/) | Which channel needs investigation and which month has the highest daily ATM demand? | [Pipelines](Assignment_2/queries/pipelines.json) · [Results](Assignment_2/output/) |
-| [Group Project · Banking Analytics](project/) | Which branches should pilot a joint customer review? | [Dashboard gallery](project/Gallery.md) · [Presentation](project/Banking_Analytics.pptx) · [Ownership](project/TEAM.md) |
+| [Group Project · Banking Analytics](Group_Project/) | Which branches should pilot a joint customer review? | [Dashboard gallery](Group_Project/Gallery.md) · [Presentation](Group_Project/Banking_Analytics.pptx) · [Ownership](Group_Project/TEAM.md) |
 
-Each folder contains setup instructions and validation evidence. Both banking analyses use simulated records. ChatGPT assisted with code, verification and documentation.
+Each folder contains setup instructions and validation evidence. Both banking analyses use simulated records.
 
 ## [Assignment 1 · MongoDB Basics & Data Preparation](./Assignment_1/)
 
@@ -69,7 +69,7 @@ The cleaning checks removed one negative amount, one invalid date and one duplic
 
 **Tools** · Python · MongoDB · mongosh · HTML
 
-## [Group Project · Banking Analytics](project/)
+## [Group Project · Banking Analytics](Group_Project/)
 
 ### Branch Priority — Where should the bank pilot a joint review?
 
@@ -77,7 +77,7 @@ The cleaning checks removed one negative amount, one invalid date and one duplic
 
 The analysis links 1,000 customers, 1,200 accounts, 300 loans and 9,998 transaction attempts across 10 branches. A customer and branch qualify as one case when at least two distinct signals appear together. The signals are an inactive account balance, unverified KYC, a loan under review and a failed payment that passes the date checks. Repeated failures count as one signal.
 
-![Branch Priority dashboard showing joint review cases by branch](project/dashboard/Dashboard.png)
+![Branch Priority dashboard showing joint review cases by branch](Group_Project/dashboard/Dashboard.png)
 
 ### Group members and responsibilities
 
@@ -95,10 +95,10 @@ The analysis links 1,000 customers, 1,200 accounts, 300 loans and 9,998 transact
 
 | Step | Files |
 |---|---|
-| 1. Review the questions and owners | [Decision index](project/documentation/Problem_statements.md) · [Group members](project/TEAM.md) |
-| 2. Inspect the data | [Data model](project/Data_Model.md) · [Cleaning log](project/documentation/Cleaning_log.md) · [Validation checks](project/Checks.md) |
-| 3. Reproduce the findings | [Query guide](project/Query_Guide.md) · [MongoDB scripts](project/queries/) · [Execution results](project/output/) |
-| 4. Explore the dashboard | [Dashboard preview](project/dashboard/) · [All ten charts](project/Gallery.md) |
-| 5. Review the recommendation | [Report](project/report.md) · [Presentation](project/Banking_Analytics.pptx) · [Presentation guide](project/VIVA.md) |
+| 1. Review the questions and owners | [Decision index](Group_Project/documentation/Problem_statements.md) · [Group members](Group_Project/TEAM.md) |
+| 2. Inspect the data | [Data model](Group_Project/Data_Model.md) · [Cleaning log](Group_Project/documentation/Cleaning_log.md) · [Validation checks](Group_Project/Checks.md) |
+| 3. Reproduce the findings | [Query guide](Group_Project/Query_Guide.md) · [MongoDB scripts](Group_Project/queries/) · [Execution results](Group_Project/output/) |
+| 4. Explore the dashboard | [Dashboard preview](Group_Project/dashboard/) · [All ten charts](Group_Project/Gallery.md) |
+| 5. Review the recommendation | [Report](Group_Project/report.md) · [Presentation](Group_Project/Banking_Analytics.pptx) · [Presentation guide](Group_Project/VIVA.md) |
 
 **Tools** · MongoDB · mongosh · Python · HTML · Redis (optional)
