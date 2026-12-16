@@ -30,3 +30,6 @@ The records were generated for coursework. Random outcomes can produce apparent 
 | Verification | [MongoDB 9.0.8 output](output/mongodb.json) · [Python controls](output/control.json) · [Reconciliation](output/) |
 
 Run the [verification script](verify.py) to reproduce the cleaned dataset and check the totals against the MongoDB results.
+
+
+**AI disclosure** — ChatGPT assisted with documentation, submission preparation and verification checks.
