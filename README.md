@@ -8,7 +8,7 @@
 |---|---|---|
 | [Assignment 1 · MetroTrace](Assignment_1/) | Where should staff review unreturned items first? | [Results](Assignment_1/output/results.md) |
 | [Assignment 2 · BankPulse](Assignment_2/) | Which channel needs investigation and which month has the highest daily ATM demand? | [Pipelines](Assignment_2/queries/pipelines.json) · [Results](Assignment_2/output/) |
-| [Team project · Banking Analytics](project/) | Which branches should pilot a joint customer review? | [Dashboard gallery](project/Gallery.md) · [Presentation](project/Banking_Analytics.pptx) · [Ownership](project/TEAM.md) |
+| [Group Project · Banking Analytics](project/) | Which branches should pilot a joint customer review? | [Dashboard gallery](project/Gallery.md) · [Presentation](project/Banking_Analytics.pptx) · [Ownership](project/TEAM.md) |
 
 Each folder contains setup instructions and validation evidence. Both banking analyses use simulated records. ChatGPT assisted with code, verification and documentation.
 
@@ -40,3 +40,65 @@ An item can have several claims. To count each item once, the query groups claim
 | 4. Inspect the results | [MongoDB Compass screenshots and outputs](./Assignment_1/output/) |
 
 **Tools** · Python · MongoDB · MongoDB Compass · mongosh
+
+## [Assignment 2 · Two Business Problems](Assignment_2/)
+
+### BankPulse — Retail banking operations
+
+Which payment channel should the bank investigate first? How much cash should it plan to supply to ATMs each day? BankPulse uses **9,998 simulated transactions from 2025** to answer both questions.
+
+### What the queries show
+
+| Business question | Finding | Recommended action |
+|---|---|---|
+| Which channel had the highest failure rate? | UPI had 88 failures in 1,946 attempts (4.52%). Branches recorded 90 failures in 2,050 attempts (4.39%). | Investigate UPI reliability and review the larger number of branch cases before changing staffing. |
+| Which month had the highest daily ATM demand? | February averaged ₹93,600.08 per calendar day. July had the highest monthly total. | Use February to test daily cash capacity and July to plan monthly funding. |
+
+The cleaning checks removed one negative amount, one invalid date and one duplicate from 10,001 rows. The remaining records include **9,443 successful, 381 failed and 174 pending attempts**. The ATM analysis counts only the 656 successful withdrawals.
+
+![BankPulse dashboard showing failure rates and daily ATM demand](Assignment_2/dashboard/BankPulse.png)
+
+### Explore Assignment 2
+
+| Step | Files |
+|---|---|
+| 1. Understand the dataset | [Source and scope](Assignment_2/documentation/Dataset_description.md) · [Data dictionary](Assignment_2/documentation/Data_dictionary.md) |
+| 2. Check the preparation | [Cleaning log](Assignment_2/documentation/Cleaning_validation_log.md) · [Clean data](Assignment_2/data/clean/) |
+| 3. Run and verify the analysis | [MongoDB queries](Assignment_2/queries/) · [Python verification](Assignment_2/verify.py) |
+| 4. Inspect the findings | [Channel reliability](Assignment_2/documentation/Channel_reliability.md) · [ATM planning](Assignment_2/documentation/ATM_cash_planning.md) · [Result screenshots](Assignment_2/output/Reports.md) · [Dashboard](Assignment_2/dashboard/) |
+
+**Tools** · Python · MongoDB · mongosh · HTML
+
+## [Group Project · Banking Analytics](project/)
+
+### Branch Priority — Where should the bank pilot a joint review?
+
+**Jaipur Central and Mumbai Fort each have nine qualifying cases.** A pilot at both branches would cover 18 of 60 cases (30%). The group recommends checking customer IDs before outreach because one customer can appear at multiple branches.
+
+The analysis links 1,000 customers, 1,200 accounts, 300 loans and 9,998 transaction attempts across 10 branches. A customer and branch qualify as one case when at least two distinct signals appear together. The signals are an inactive account balance, unverified KYC, a loan under review and a failed payment that passes the date checks. Repeated failures count as one signal.
+
+![Branch Priority dashboard showing joint review cases by branch](project/dashboard/Dashboard.png)
+
+### Group members and responsibilities
+
+
+| Member | Roll number | Area | Problems | Presentation responsibility |
+|---|---|---|---|---|
+| Harsh Sharma | 075025 | Transactions | T1, T2 | Channel failures and daily ATM cash demand |
+| Sambhav Mittal | 075039 | Accounts | A1, A2 | Inactive balances and multi-branch account holders |
+| Suyash Raj Sitlani | 075046 | Loans | L1, L2 | Loan review backlog and closure share by cohort |
+| Piyush Deswal | 075036 | Customers | C1, C2 | KYC follow-up and new customers |
+| Manjeet Kumar | 075031 | Branches | B1 | Branch servicing load |
+| Whole group | All five | Branch Priority | G1 | Select branches for a joint review using the two-signal rule |
+
+### Explore the Group Project
+
+| Step | Files |
+|---|---|
+| 1. Review the questions and owners | [Decision index](project/documentation/Problem_statements.md) · [Group members](project/TEAM.md) |
+| 2. Inspect the data | [Data model](project/Data_Model.md) · [Cleaning log](project/documentation/Cleaning_log.md) · [Validation checks](project/Checks.md) |
+| 3. Reproduce the findings | [Query guide](project/Query_Guide.md) · [MongoDB scripts](project/queries/) · [Execution results](project/output/) |
+| 4. Explore the dashboard | [Dashboard preview](project/dashboard/) · [All ten charts](project/Gallery.md) |
+| 5. Review the recommendation | [Report](project/report.md) · [Presentation](project/Banking_Analytics.pptx) · [Presentation guide](project/VIVA.md) |
+
+**Tools** · MongoDB · mongosh · Python · HTML · Redis (optional)
