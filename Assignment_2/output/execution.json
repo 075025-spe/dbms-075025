@@ -1,0 +1,154 @@
+{
+  "version": "9.0.8",
+  "database": "BankPulse_A2_075025",
+  "counts": {
+    "Transactions": 9998
+  },
+  "results": {
+    "status": [
+      {
+        "_id": "failed",
+        "attempts": 381
+      },
+      {
+        "_id": "pending",
+        "attempts": 174
+      },
+      {
+        "_id": "success",
+        "attempts": 9443
+      }
+    ],
+    "channels": [
+      {
+        "_id": "UPI",
+        "attempts": 1946,
+        "failed": 88,
+        "pending": 31,
+        "failurePct": 4.522096608427543
+      },
+      {
+        "_id": "branch",
+        "attempts": 2050,
+        "failed": 90,
+        "pending": 34,
+        "failurePct": 4.390243902439024
+      },
+      {
+        "_id": "internet_banking",
+        "attempts": 2039,
+        "failed": 75,
+        "pending": 36,
+        "failurePct": 3.678273663560569
+      },
+      {
+        "_id": "mobile_app",
+        "attempts": 2027,
+        "failed": 70,
+        "pending": 45,
+        "failurePct": 3.4533793783917117
+      },
+      {
+        "_id": "ATM",
+        "attempts": 1936,
+        "failed": 58,
+        "pending": 28,
+        "failurePct": 2.9958677685950414
+      }
+    ],
+    "months": [
+      {
+        "_id": "2025-02",
+        "withdrawals": 73,
+        "paise": 262080220,
+        "days": 28,
+        "dailyINR": 93600.07857142857
+      },
+      {
+        "_id": "2025-07",
+        "withdrawals": 65,
+        "paise": 272342111,
+        "days": 31,
+        "dailyINR": 87852.29387096774
+      },
+      {
+        "_id": "2025-10",
+        "withdrawals": 65,
+        "paise": 246979648,
+        "days": 31,
+        "dailyINR": 79670.85419354838
+      },
+      {
+        "_id": "2025-11",
+        "withdrawals": 58,
+        "paise": 224032886,
+        "days": 30,
+        "dailyINR": 74677.62866666667
+      },
+      {
+        "_id": "2025-05",
+        "withdrawals": 60,
+        "paise": 228433423,
+        "days": 31,
+        "dailyINR": 73688.20096774194
+      },
+      {
+        "_id": "2025-12",
+        "withdrawals": 55,
+        "paise": 211442175,
+        "days": 31,
+        "dailyINR": 68207.15322580645
+      },
+      {
+        "_id": "2025-01",
+        "withdrawals": 49,
+        "paise": 196646897,
+        "days": 31,
+        "dailyINR": 63434.482903225806
+      },
+      {
+        "_id": "2025-08",
+        "withdrawals": 50,
+        "paise": 188973913,
+        "days": 31,
+        "dailyINR": 60959.32677419355
+      },
+      {
+        "_id": "2025-09",
+        "withdrawals": 52,
+        "paise": 175498208,
+        "days": 30,
+        "dailyINR": 58499.40266666667
+      },
+      {
+        "_id": "2025-04",
+        "withdrawals": 52,
+        "paise": 168808004,
+        "days": 30,
+        "dailyINR": 56269.33466666667
+      },
+      {
+        "_id": "2025-03",
+        "withdrawals": 39,
+        "paise": 151638547,
+        "days": 31,
+        "dailyINR": 48915.66032258065
+      },
+      {
+        "_id": "2025-06",
+        "withdrawals": 38,
+        "paise": 137491094,
+        "days": 30,
+        "dailyINR": 45830.36466666667
+      }
+    ],
+    "control": [
+      {
+        "_id": null,
+        "paise": 2464367126,
+        "withdrawals": 656
+      }
+    ],
+    "duplicates": []
+  }
+}
