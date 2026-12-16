@@ -12,9 +12,9 @@
 
 ## Open and reproduce
 
-[Download the interactive dashboard](https://github.com/075025-spe/dbms-075025/raw/refs/heads/main/project/Dashboard.html) or [browse the chart gallery](Gallery.md).
+[Download the interactive dashboard](https://github.com/075025-spe/dbms-075025/raw/refs/heads/main/Group_Project/Dashboard.html) or [browse the chart gallery](Gallery.md).
 
-1. Download the repository and open project/Dashboard.html in Chrome or Edge. The page includes the verified MongoDB snapshot and needs no network. GitHub's file preview displays HTML source. The [fallback gallery](Gallery.md) provides one screenshot per decision.
+1. Download the repository and open Group_Project/Dashboard.html in Chrome or Edge. The page includes the verified MongoDB snapshot and needs no network. GitHub's file preview displays HTML source. The [fallback gallery](Gallery.md) provides one screenshot per decision.
 2. From the project directory run the commands below with Python 3.11, a running local MongoDB 5.0+ server and mongosh. Python uses only the standard library. The generator recreates the five source files with seed 42. Validation regenerates cleaned files and compares the supplied results with independent calculations. The mongosh step uses a separate database, Banking_Team_075025. The last step rechecks the MongoDB run against the audited reference and rebuilds the HTML. If that database already holds different data, use a fresh local instance. No existing collection is dropped.
 
 ~~~sh
@@ -67,8 +67,8 @@ The 13 December 2026 portfolio snapshot covers 1,200 accounts, 1,000 customers, 
 
 The joint review measures the number of cases where two teams can act together. An office with a large loan balance can still have few overlapping cases. Compare case counts with exposure before assigning staff. During a pilot, measure verified closures per staff hour and duplicate contacts.
 
-## Scope and disclosure
+## Scope
 
 The student-supplied retail banking simulation also supports the individual BankPulse assignment. T1 and T2 revisit that analysis. The group adds account, loan and customer decisions and a new cross-collection case definition. Confirm reuse expectations with the instructor. Read the [limitations](Data_Model.md) before drawing conclusions.
 
-AI disclosure: ChatGPT assisted with problem framing, coding, validation, dashboard design, slides and drafting the interpretation.
+AI helped with code, analysis, dashboards, slides and GitHub uploads.
